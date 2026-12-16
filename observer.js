@@ -1686,6 +1686,10 @@
       }
       #${PICKER_ID} .styx-pk-upgrade-sub {
         font-size: 12px; color: #c2cbd6; line-height: 1.45;
+        overflow-wrap: anywhere;
+      }
+      #${PICKER_ID} .styx-pk-upgrade-trust {
+        font-size: 11px; color: #8a93a0; line-height: 1.45;
       }
       #${PICKER_ID} .styx-pk-upgrade-plan {
         padding: 10px 12px; border-radius: 8px;
@@ -1709,6 +1713,18 @@
         line-height: 1.2; cursor: pointer;
       }
       #${PICKER_ID} .styx-pk-upgrade-cta-price { font-size: 11px; font-weight: 600; opacity: 0.85; }
+      #${PICKER_ID} .styx-pk-upgrade-cta-secondary {
+        background: transparent; color: #f3efe6; border-color: #3a414b;
+      }
+      #${PICKER_ID} .styx-pk-upgrade-recommended {
+        padding: 1px 7px; border-radius: 999px;
+        background: #1a1209; color: #fff;
+        font-size: 10px; font-weight: 800;
+        letter-spacing: 0.04em; text-transform: uppercase;
+      }
+      #${PICKER_ID} .styx-pk-upgrade-cta-sub {
+        font-size: 11px; font-weight: 500; line-height: 1.35; opacity: 0.85;
+      }
       #${PICKER_ID} .styx-pk-upgrade-cta:disabled {
         opacity: 0.55; cursor: not-allowed;
       }
@@ -1959,7 +1975,56 @@
    * Phase 3 will replace the CTA's "Coming soon" stub with an
    * ExtensionPay.openPaymentPage() call.
    */
-  function showPickerUpgradeScreen(root, reason = "locked") {
+  // Locked-cart names for upgrade copy. Escaped before interpolation because
+  // the upgrade screen is built with innerHTML; truncated and capped at three
+  // names plus "and N more" so long list names cannot blow out the picker.
+  function formatLockedCartNames(names) {
+    const seen = new Set();
+    const clean = [];
+    for (const raw of Array.isArray(names) ? names : []) {
+      const name = String(raw || "").trim().replace(/\s+/g, " ");
+      if (!name || seen.has(name.toLowerCase())) continue;
+      seen.add(name.toLowerCase());
+      clean.push(name.length > 48 ? `${name.slice(0, 47)}…` : name);
+    }
+    const shown = clean
+      .slice(0, 3)
+      .map((name) => `“${escapeHtml(name)}”`);
+    if (clean.length > 3) {
+      shown.push(escapeHtml(t("popup_paywall_andMore", [clean.length - 3])));
+    }
+    return { text: shown.join(", "), count: clean.length };
+  }
+
+  // Shared plan markup for both on-page upgrade surfaces: recommended
+  // Lifetime first, Annual second, "cancel anytime" only on Annual.
+  function upgradePlanHtml(backAction, backLabel) {
+    return `
+        <div class="styx-pk-upgrade-plan">
+          <ul class="styx-pk-upgrade-features">
+            <li>${t("popup_paywall_feature_everyList")}</li>
+            <li>${t("popup_paywall_feature_addRightCart")}</li>
+            <li>${t("popup_paywall_feature_sendAnyCart")}</li>
+          </ul>
+        </div>
+        <div class="styx-pk-upgrade-actions">
+          <button type="button" class="styx-pk-upgrade-cta" data-styx-action="upgrade-go" data-styx-plan="lifetime">
+            <span class="styx-pk-upgrade-recommended">${t("popup_paywall_recommended")}</span>
+            <span class="styx-pk-upgrade-cta-label">${t("popup_paywall_lifetime")}</span>
+            <span class="styx-pk-upgrade-cta-price">${t("popup_paywall_lifetimePrice")}</span>
+            <span class="styx-pk-upgrade-cta-sub">${t("popup_paywall_lifetimeSub")}</span>
+          </button>
+          <button type="button" class="styx-pk-upgrade-cta styx-pk-upgrade-cta-secondary" data-styx-action="upgrade-go" data-styx-plan="annual">
+            <span class="styx-pk-upgrade-cta-label">${t("popup_paywall_annual")}</span>
+            <span class="styx-pk-upgrade-cta-price">${t("popup_paywall_annualPrice")}</span>
+            <span class="styx-pk-upgrade-cta-sub">${t("popup_paywall_annualSub")}</span>
+          </button>
+          <button type="button" class="styx-pk-upgrade-back" data-styx-action="${backAction}">${backLabel}</button>
+        </div>
+        <div class="styx-pk-upgrade-trust">${t("popup_paywall_trustNote")}</div>`;
+  }
+
+  function showPickerUpgradeScreen(root, reason = "locked", lockedNames = []) {
     const modal = root.querySelector(".styx-pk-modal");
     if (!modal) return;
     // Preserve the existing innerHTML so Back can restore it without
@@ -1968,34 +2033,22 @@
       modal.dataset.styxOriginalHtml = modal.innerHTML;
     }
     const isLimit = reason === "limit";
+    const locked = formatLockedCartNames(lockedNames);
     const title = isLimit ? t("observer_upgrade_limitTitle") : t("observer_upgrade_renewTitle");
     const sub = isLimit
-      ? t("observer_upgrade_limitSub")
-      : t("observer_upgrade_renewSub");
+      ? locked.count
+        ? t("popup_paywall_limitSubLocked", [locked.text])
+        : t("observer_upgrade_limitSub")
+      : locked.count
+        ? t("popup_paywall_renewSubLocked", [locked.text])
+        : t("observer_upgrade_renewSub");
 
     modal.innerHTML = `
       <button type="button" class="styx-pk-close" data-styx-action="cancel" aria-label="${escapeHtml(t("observer_close"))}">×</button>
       <div class="styx-pk-upgrade">
         <div class="styx-pk-upgrade-title">${title}</div>
         <div class="styx-pk-upgrade-sub">${sub}</div>
-        <div class="styx-pk-upgrade-plan">
-          <ul class="styx-pk-upgrade-features">
-            <li>${t("observer_upgrade_feature_unlimited")}</li>
-            <li>${t("observer_upgrade_feature_fullEditing")}</li>
-            <li>${t("observer_upgrade_feature_cancelAnytime")}</li>
-          </ul>
-        </div>
-        <div class="styx-pk-upgrade-actions">
-          <button type="button" class="styx-pk-upgrade-cta" data-styx-action="upgrade-go" data-styx-plan="annual">
-            <span class="styx-pk-upgrade-cta-label">${t("popup_paywall_annual")}</span>
-            <span class="styx-pk-upgrade-cta-price">${t("popup_paywall_annualPrice")}</span>
-          </button>
-          <button type="button" class="styx-pk-upgrade-cta" data-styx-action="upgrade-go" data-styx-plan="lifetime">
-            <span class="styx-pk-upgrade-cta-label">${t("popup_paywall_lifetime")}</span>
-            <span class="styx-pk-upgrade-cta-price">${t("popup_paywall_lifetimePrice")}</span>
-          </button>
-          <button type="button" class="styx-pk-upgrade-back" data-styx-action="upgrade-back">${t("observer_backToCarts")}</button>
-        </div>
+        ${upgradePlanHtml("upgrade-back", t("observer_backToCarts"))}
       </div>
     `;
   }
@@ -2011,7 +2064,7 @@
   // button. Reuses the picker's styx-pk-* styling (scoped under #__styx-picker)
   // and wires its own close + plan handlers. Shown when a free-tier user tries
   // to push a LOCKED custom cart to their Amazon cart.
-  function openWishlistUpgrade() {
+  function openWishlistUpgrade(lockedName) {
     injectPickerStyles();
     dismissPicker(); // clear any existing overlay reusing PICKER_ID
     const root = document.createElement("div");
@@ -2026,28 +2079,15 @@
         </div>
         <div class="styx-pk-upgrade">
           <div class="styx-pk-upgrade-title">${t("observer_upgrade_premiumCartTitle")}</div>
-          <div class="styx-pk-upgrade-sub">
-            ${t("observer_upgrade_premiumCartSub")}
-          </div>
-          <div class="styx-pk-upgrade-plan">
-            <ul class="styx-pk-upgrade-features">
-              <li>${t("observer_upgrade_feature_allCarts")}</li>
-              <li>${t("observer_upgrade_feature_sendAny")}</li>
-              <li>${t("observer_upgrade_feature_cancelAnytime")}</li>
-            </ul>
-          </div>
-          <div class="styx-pk-upgrade-actions">
-            <button type="button" class="styx-pk-upgrade-cta" data-styx-action="upgrade-go" data-styx-plan="annual">
-              <span class="styx-pk-upgrade-cta-label">${t("popup_paywall_annual")}</span>
-              <span class="styx-pk-upgrade-cta-price">${t("popup_paywall_annualPrice")}</span>
-            </button>
-            <button type="button" class="styx-pk-upgrade-cta" data-styx-action="upgrade-go" data-styx-plan="lifetime">
-              <span class="styx-pk-upgrade-cta-label">${t("popup_paywall_lifetime")}</span>
-              <span class="styx-pk-upgrade-cta-price">${t("popup_paywall_lifetimePrice")}</span>
-            </button>
-            <button type="button" class="styx-pk-upgrade-back" data-styx-action="cancel">${t("observer_notNow")}</button>
-          </div>
-        </div>
+          <div class="styx-pk-upgrade-sub">${(() => {
+            const locked = formatLockedCartNames(
+              lockedName ? [lockedName] : [],
+            );
+            return locked.count
+              ? t("observer_upgrade_premiumCartSubLocked", [locked.text])
+              : t("observer_upgrade_premiumCartSub");
+          })()}</div>
+          ${upgradePlanHtml("cancel", t("observer_notNow"))}
       </div>`;
     document.body.appendChild(root);
     applyPickerTheme(root);
@@ -2181,7 +2221,10 @@
       });
       if (!res || !res.ok) {
         if (res && res.limitReached) {
-          showPickerUpgradeScreen(root, "limit");
+          const lockedNames = (ctx && ctx.targets ? ctx.targets : [])
+            .filter((target) => target.access === "locked")
+            .map((target) => target.name);
+          showPickerUpgradeScreen(root, "limit", lockedNames);
           return;
         }
         if (errSlot) errSlot.textContent = (res && res.error) || t("observer_err_createListFailed");
@@ -2420,9 +2463,11 @@
           });
         } else if (action.dataset.styxAction === "create-new") {
           const targets = ctx && ctx.targets ? ctx.targets : [];
-          const hasLocked = targets.some((t) => t.access === "locked");
-          if (hasLocked) {
-            showPickerUpgradeScreen(root, "limit");
+          const lockedNames = targets
+            .filter((target) => target.access === "locked")
+            .map((target) => target.name);
+          if (lockedNames.length) {
+            showPickerUpgradeScreen(root, "limit", lockedNames);
             return;
           }
           showPickerCreateScreen(root, item, qty, ctx);
@@ -2439,7 +2484,13 @@
       // Lets the user discover *why* the row is dim without losing context
       // on the Amazon page.
       if (row.getAttribute("aria-disabled") === "true") {
-        showPickerUpgradeScreen(root);
+        const lockedNames = (ctx && ctx.targets ? ctx.targets : [])
+          .filter((target) => target.access === "locked")
+          .map((target) => target.name);
+        showPickerUpgradeScreen(root, "locked", [
+          row.dataset.cartName,
+          ...lockedNames,
+        ]);
         return;
       }
 
@@ -2624,7 +2675,7 @@
       e.preventDefault();
       e.stopPropagation();
       if (wlLocked) {
-        openWishlistUpgrade();
+        openWishlistUpgrade(title.textContent);
         return;
       }
       if (btn.dataset.busy === "1") return;

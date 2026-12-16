@@ -668,42 +668,36 @@
     "message": "Digite um valor"
   },
   "popup_paywall_title": {
-    "message": "Fazer upgrade para Premium"
+    "message": "Um carrinho para cada ocasião",
+    "description": "Paywall copy."
   },
   "popup_paywall_sub": {
-    "message": "Você está usando todos os seus carrinhos gratuitos salvos. O Premium libera mais espaço para o seu jeito de comprar."
+    "message": "Pare de misturar presentes, compras, material de trabalho e projetos de casa em uma única finalização. O Premium transforma cada lista da Amazon em um carrinho Styx ativo.",
+    "description": "Paywall copy."
   },
   "popup_paywall_ctaSub": {
-    "message": "Economize mais tempo do seu jeito de comprar — listas de presentes, reposições, ocasiões, comparações lado a lado."
+    "message": "Pare de misturar presentes, compras, material de trabalho e projetos de casa em uma única finalização. O Premium transforma cada lista da Amazon em um carrinho Styx ativo.",
+    "description": "Paywall copy."
   },
   "popup_paywall_limitTitle": {
-    "message": "Você usou todos os seus $1 carrinhos gratuitos",
-    "placeholders": {
-      "1": {
-        "content": "$1"
-      }
-    }
+    "message": "Mantenha cada carrinho em jogo",
+    "description": "Paywall copy."
   },
   "popup_paywall_limitSub": {
-    "message": "Faça upgrade para Premium para salvar mais — seus carrinhos existentes permanecem exatamente como estão."
+    "message": "A versão grátis inclui 3 carrinhos. O Premium libera cada carrinho adicionado depois — presentes, compras, trabalho e projetos de casa, todos separados na finalização.",
+    "description": "Paywall copy."
   },
   "popup_paywall_renewTitle": {
-    "message": "Bem-vindo(a) de volta"
+    "message": "Seus carrinhos ainda estão aqui",
+    "description": "Paywall copy."
   },
   "popup_paywall_renewSub": {
-    "message": "Renove o Premium para desbloquear seus carrinhos somente leitura. Tudo o que você salvou ainda está aqui, esperando."
-  },
-  "popup_paywall_feature_unlimited": {
-    "message": "Carrinhos ilimitados (contra 3 gratuitos)"
-  },
-  "popup_paywall_feature_curated": {
-    "message": "Mantenha listas organizadas para presentes, reposições e ocasiões"
-  },
-  "popup_paywall_feature_cancelAnytime": {
-    "message": "Cancele quando quiser — todos os carrinhos continuam visíveis com 3 gratuitos"
+    "message": "Renove o Premium para reativar seus carrinhos bloqueados. Seus 3 carrinhos grátis e seu carrinho da Amazon continuarão funcionando de qualquer forma.",
+    "description": "Paywall copy."
   },
   "popup_paywall_haveCode": {
-    "message": "Tem um código?"
+    "message": "Tem um código promocional?",
+    "description": "Paywall copy."
   },
   "popup_paywall_promoCode": {
     "message": "Código promocional"
@@ -1125,37 +1119,28 @@
     "message": "Não foi possível criar a lista."
   },
   "observer_upgrade_limitTitle": {
-    "message": "Limite de carrinhos atingido"
+    "message": "Mantenha cada carrinho em jogo",
+    "description": "Paywall copy."
   },
   "observer_upgrade_limitSub": {
-    "message": "Você atingiu o limite gratuito de 3 carrinhos. Faça upgrade para Premium para criar carrinhos ilimitados e desbloquear a edição completa!"
+    "message": "A versão grátis inclui 3 carrinhos. O Premium libera cada carrinho adicionado depois — presentes, compras, trabalho e projetos de casa, todos separados na finalização.",
+    "description": "Paywall copy."
   },
   "observer_upgrade_renewTitle": {
-    "message": "Renovar Premium"
+    "message": "Seus carrinhos ainda estão aqui",
+    "description": "Paywall copy."
   },
   "observer_upgrade_renewSub": {
-    "message": "Este carrinho está somente leitura no plano gratuito. Faça upgrade para Premium para adicionar itens a todos os seus carrinhos salvos!"
-  },
-  "observer_upgrade_feature_unlimited": {
-    "message": "Carrinhos ilimitados"
-  },
-  "observer_upgrade_feature_fullEditing": {
-    "message": "Editar, restaurar, renomear, combinar — funcionalidade completa"
-  },
-  "observer_upgrade_feature_cancelAnytime": {
-    "message": "Cancele quando quiser; os carrinhos continuam legíveis"
+    "message": "Renove o Premium para reativar seus carrinhos bloqueados. Seus 3 carrinhos grátis e seu carrinho da Amazon continuarão funcionando de qualquer forma.",
+    "description": "Paywall copy."
   },
   "observer_upgrade_premiumCartTitle": {
-    "message": "Carrinho Premium"
+    "message": "Mantenha cada carrinho em jogo",
+    "description": "Paywall copy."
   },
   "observer_upgrade_premiumCartSub": {
-    "message": "Este carrinho está bloqueado no plano gratuito. Faça upgrade para enviá-lo ao seu carrinho da Amazon e desbloquear todos os seus carrinhos."
-  },
-  "observer_upgrade_feature_allCarts": {
-    "message": "Use todos os seus carrinhos de listas da Amazon"
-  },
-  "observer_upgrade_feature_sendAny": {
-    "message": "Envie qualquer carrinho para o seu carrinho da Amazon"
+    "message": "Este carrinho está bloqueado no plano grátis. O Premium libera este e todos os outros carrinhos, para enviar qualquer carrinho de volta para a finalização.",
+    "description": "Paywall copy."
   },
   "observer_yourStyxCarts": {
     "message": "Seus carrinhos Styx"
@@ -2221,5 +2206,87 @@
   "popup_paywall_terms": {
     "message": "Terms of Use (EULA)",
     "description": "Link label under the paywall plan buttons."
+  },
+  "popup_paywall_limitSubLocked": {
+    "message": "A versão grátis inclui 3 carrinhos. O Premium libera $1 e cada carrinho adicionado depois — presentes, compras, trabalho e projetos de casa, todos separados na finalização.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_limitSubCount": {
+    "message": "A versão grátis inclui 3 carrinhos. O Premium libera seus outros $1 carrinhos e cada carrinho adicionado depois — presentes, compras, trabalho e projetos de casa, todos separados na finalização.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_renewSubLocked": {
+    "message": "Renove o Premium para reativar $1. Seus 3 carrinhos grátis e seu carrinho da Amazon continuarão funcionando de qualquer forma.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_renewSubCount": {
+    "message": "Renove o Premium para reativar seus outros $1 carrinhos. Seus 3 carrinhos grátis e seu carrinho da Amazon continuarão funcionando de qualquer forma.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_feature_everyList": {
+    "message": "Use cada lista da Amazon como carrinho Styx",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_feature_addRightCart": {
+    "message": "Adicione itens ao carrinho certo enquanto navega",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_feature_sendAnyCart": {
+    "message": "Envie qualquer carrinho de volta para a finalização em um só passo",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_recommended": {
+    "message": "Recomendado",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_lifetimeSub": {
+    "message": "Pague uma vez. Sem assinatura para lembrar.",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_annualSub": {
+    "message": "Renova todo ano. Cancele quando quiser.",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_trustNote": {
+    "message": "Seus carrinhos ficam na sua conta da Amazon. Esvaziar e salvar continuará grátis mesmo se o Premium terminar. Pagamento seguro via ExtensionPay/Stripe no Chrome ou App Store no Safari.",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_andMore": {
+    "message": "e mais $1",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "observer_upgrade_premiumCartSubLocked": {
+    "message": "O Premium libera $1 e todos os outros carrinhos, para enviar qualquer carrinho de volta para a finalização.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
   }
 }

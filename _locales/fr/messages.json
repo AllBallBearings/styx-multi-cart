@@ -668,42 +668,36 @@
     "message": "Saisir une valeur"
   },
   "popup_paywall_title": {
-    "message": "Passer à Premium"
+    "message": "Un panier pour chaque occasion",
+    "description": "Paywall copy."
   },
   "popup_paywall_sub": {
-    "message": "Vous utilisez déjà tous vos paniers gratuits. Premium vous offre plus d'espace pour votre façon de faire vos achats."
+    "message": "Ne mélangez plus cadeaux, courses, fournitures de travail et projets maison dans une seule commande. Premium transforme chaque liste Amazon en panier Styx actif.",
+    "description": "Paywall copy."
   },
   "popup_paywall_ctaSub": {
-    "message": "Gagnez du temps dans vos achats — listes de cadeaux, réassorts, occasions, comparaisons côte à côte."
+    "message": "Ne mélangez plus cadeaux, courses, fournitures de travail et projets maison dans une seule commande. Premium transforme chaque liste Amazon en panier Styx actif.",
+    "description": "Paywall copy."
   },
   "popup_paywall_limitTitle": {
-    "message": "Vous avez utilisé vos $1 paniers gratuits",
-    "placeholders": {
-      "1": {
-        "content": "$1"
-      }
-    }
+    "message": "Gardez chaque panier en jeu",
+    "description": "Paywall copy."
   },
   "popup_paywall_limitSub": {
-    "message": "Passez à Premium pour en enregistrer davantage — vos paniers existants restent inchangés."
+    "message": "La version gratuite comprend 3 paniers. Premium débloque chaque panier ajouté ensuite — cadeaux, courses, travail, projets maison, tous séparés au paiement.",
+    "description": "Paywall copy."
   },
   "popup_paywall_renewTitle": {
-    "message": "Content de vous revoir"
+    "message": "Vos paniers sont toujours là",
+    "description": "Paywall copy."
   },
   "popup_paywall_renewSub": {
-    "message": "Renouvelez Premium pour débloquer vos paniers en lecture seule. Tout ce que vous avez enregistré est toujours là."
-  },
-  "popup_paywall_feature_unlimited": {
-    "message": "Paniers illimités (contre 3 en gratuit)"
-  },
-  "popup_paywall_feature_curated": {
-    "message": "Conservez des listes organisées pour cadeaux, réassorts, occasions"
-  },
-  "popup_paywall_feature_cancelAnytime": {
-    "message": "Annulez à tout moment — tous les paniers restent visibles avec 3 gratuits"
+    "message": "Renouvelez Premium pour réactiver vos paniers verrouillés. Vos 3 paniers gratuits et votre panier Amazon continuent de fonctionner dans tous les cas.",
+    "description": "Paywall copy."
   },
   "popup_paywall_haveCode": {
-    "message": "Vous avez un code ?"
+    "message": "Vous avez un code promo ?",
+    "description": "Paywall copy."
   },
   "popup_paywall_promoCode": {
     "message": "Code promo"
@@ -1125,37 +1119,28 @@
     "message": "Impossible de créer la liste."
   },
   "observer_upgrade_limitTitle": {
-    "message": "Limite de paniers atteinte"
+    "message": "Gardez chaque panier en jeu",
+    "description": "Paywall copy."
   },
   "observer_upgrade_limitSub": {
-    "message": "Vous avez atteint la limite gratuite de 3 paniers. Passez à Premium pour créer des paniers illimités et débloquer l'édition complète !"
+    "message": "La version gratuite comprend 3 paniers. Premium débloque chaque panier ajouté ensuite — cadeaux, courses, travail, projets maison, tous séparés au paiement.",
+    "description": "Paywall copy."
   },
   "observer_upgrade_renewTitle": {
-    "message": "Renouveler Premium"
+    "message": "Vos paniers sont toujours là",
+    "description": "Paywall copy."
   },
   "observer_upgrade_renewSub": {
-    "message": "Ce panier est en lecture seule dans la formule gratuite. Passez à Premium pour ajouter des articles à tous vos paniers enregistrés !"
-  },
-  "observer_upgrade_feature_unlimited": {
-    "message": "Paniers illimités"
-  },
-  "observer_upgrade_feature_fullEditing": {
-    "message": "Modifier, restaurer, renommer, fusionner — toutes les fonctionnalités"
-  },
-  "observer_upgrade_feature_cancelAnytime": {
-    "message": "Annulez à tout moment ; les paniers restent lisibles"
+    "message": "Renouvelez Premium pour réactiver vos paniers verrouillés. Vos 3 paniers gratuits et votre panier Amazon continuent de fonctionner dans tous les cas.",
+    "description": "Paywall copy."
   },
   "observer_upgrade_premiumCartTitle": {
-    "message": "Panier Premium"
+    "message": "Gardez chaque panier en jeu",
+    "description": "Paywall copy."
   },
   "observer_upgrade_premiumCartSub": {
-    "message": "Ce panier est verrouillé dans la formule gratuite. Passez à Premium pour l'envoyer vers votre panier Amazon et débloquer tous vos paniers."
-  },
-  "observer_upgrade_feature_allCarts": {
-    "message": "Utilisez tous vos paniers issus de listes Amazon"
-  },
-  "observer_upgrade_feature_sendAny": {
-    "message": "Envoyez n'importe quel panier vers votre panier Amazon"
+    "message": "Ce panier est verrouillé dans la version gratuite. Premium le débloque, ainsi que tous les autres, pour renvoyer n’importe quel panier vers le paiement.",
+    "description": "Paywall copy."
   },
   "observer_yourStyxCarts": {
     "message": "Vos paniers Styx"
@@ -2221,5 +2206,87 @@
   "popup_paywall_terms": {
     "message": "Terms of Use (EULA)",
     "description": "Link label under the paywall plan buttons."
+  },
+  "popup_paywall_limitSubLocked": {
+    "message": "La version gratuite comprend 3 paniers. Premium débloque $1 et chaque panier ajouté ensuite — cadeaux, courses, travail, projets maison, tous séparés au paiement.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_limitSubCount": {
+    "message": "La version gratuite comprend 3 paniers. Premium débloque vos $1 autres paniers et chaque panier ajouté ensuite — cadeaux, courses, travail, projets maison, tous séparés au paiement.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_renewSubLocked": {
+    "message": "Renouvelez Premium pour réactiver $1. Vos 3 paniers gratuits et votre panier Amazon continuent de fonctionner dans tous les cas.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_renewSubCount": {
+    "message": "Renouvelez Premium pour réactiver vos $1 autres paniers. Vos 3 paniers gratuits et votre panier Amazon continuent de fonctionner dans tous les cas.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_feature_everyList": {
+    "message": "Utilisez chaque liste Amazon comme panier Styx",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_feature_addRightCart": {
+    "message": "Ajoutez les articles au bon panier pendant que vous naviguez",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_feature_sendAnyCart": {
+    "message": "Renvoyez n’importe quel panier vers le paiement en un geste",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_recommended": {
+    "message": "Recommandé",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_lifetimeSub": {
+    "message": "Payez une fois. Aucun abonnement à retenir.",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_annualSub": {
+    "message": "Renouvellement annuel. Annulez à tout moment.",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_trustNote": {
+    "message": "Vos paniers restent dans votre compte Amazon. Vider et enregistrer restent gratuits même si Premium prend fin. Paiement sécurisé via ExtensionPay/Stripe sur Chrome ou l’App Store sur Safari.",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_andMore": {
+    "message": "et $1 de plus",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "observer_upgrade_premiumCartSubLocked": {
+    "message": "Premium débloque $1 et tous les autres paniers, pour renvoyer n’importe quel panier vers le paiement.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
   }
 }

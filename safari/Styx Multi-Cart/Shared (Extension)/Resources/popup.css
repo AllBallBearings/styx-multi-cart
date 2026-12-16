@@ -2063,8 +2063,8 @@ html[data-theme="dark"] .mc-item-lock-pill:focus-visible {
   border-radius: var(--mc-radius-sm);
 }
 
-/* Two-plan paywall actions: Annual + Lifetime side by side, "Maybe later"
-   spanning underneath. Each plan button stacks a label over its price. */
+/* Two-plan paywall actions: recommended Lifetime first, Annual second,
+   "Maybe later" spanning underneath. Each plan stacks label, price, terms. */
 .mc-paywall-actions {
   display: flex;
   flex-wrap: wrap;
@@ -2096,6 +2096,39 @@ html[data-theme="dark"] .mc-item-lock-pill:focus-visible {
   opacity: 0.9;
 }
 
+.mc-paywall-plan-recommended {
+  box-shadow: 0 0 0 2px var(--mc-accent-strong);
+}
+
+.mc-paywall-recommended {
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: var(--mc-accent-ink);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.mc-paywall-btn-sub {
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.35;
+  opacity: 0.85;
+}
+
+.mc-paywall-trust {
+  margin: 10px 0 0;
+  color: var(--mc-fg-soft);
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+#mc-paywall-sub {
+  overflow-wrap: anywhere;
+}
+
 .mc-paywall-features {
   margin: 6px 0 0;
   padding-left: 18px;
@@ -2120,14 +2153,16 @@ html[data-theme="dark"] .mc-item-lock-pill:focus-visible {
 
 /* "Have a code?" disclosure inside the paywall modal. */
 .mc-paywall-promo {
-  margin: 0 0 12px;
+  margin: 8px 0 12px;
   font-size: 12px;
 }
 .mc-paywall-promo > summary {
   cursor: pointer;
-  color: var(--mc-fg-soft);
+  color: var(--mc-fg-muted);
   padding: 4px 0;
   user-select: none;
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 .mc-paywall-promo > summary:hover {
   color: var(--mc-fg);

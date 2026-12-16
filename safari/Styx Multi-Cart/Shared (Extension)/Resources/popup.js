@@ -1854,7 +1854,10 @@
     // Read-only carts: clicking the upgrade pill opens the paywall in
     // renew mode. Same destination as the lapsed banner's Renew button.
     if (action === "lock-upgrade") {
-      openPaywall("renew");
+      const nameEl = li.querySelector(".mc-item-name");
+      openPaywall("renew", {
+        lockedNames: nameEl ? [nameEl.textContent] : [],
+      });
       return;
     }
 
@@ -1954,6 +1957,11 @@
   // ---- Amazon Lists dashboard --------------------------------------------
 
   const amazonListCache = new Map();
+  // Last list snapshot exactly as the service worker returned it. The paywall
+  // reads locked names from here; amazonListCache is not reliable for that
+  // because expanding a list rewrites its cached access for the thumbnail
+  // renderer.
+  let amazonListsSnapshot = [];
   let amazonListsLoaded = false;
   let amazonListsLoadPromise = null;
 
@@ -2133,6 +2141,7 @@
         return;
       }
       const lists = res.lists || [];
+      amazonListsSnapshot = lists;
       $count.textContent = String(lists.length);
       if (!lists.length) {
         $amazonListsStatus.hidden = true;
@@ -2232,7 +2241,10 @@
       // View-on-Amazon link opens the paywall. Amazon functionality (opening
       // the real list) stays available.
       if (li.dataset.locked === "1") {
-        openPaywall("limit");
+        const nameEl = li.querySelector(".mc-amazon-list-name");
+        openPaywall("limit", {
+          lockedNames: nameEl ? [nameEl.textContent] : [],
+        });
         return;
       }
 
@@ -2914,16 +2926,55 @@
   //
   // Phase 3 will replace the stub with an ExtensionPay.openPaymentPage() call.
 
-  function openPaywall(trigger) {
+  // Locked-cart names for paywall copy: the cart the user just tapped first,
+  // then the other locked carts from the last list snapshot. Names are
+  // deduped, trimmed, and truncated so a long list name cannot blow out the
+  // modal; at most three are shown, then "and N more".
+  function lockedCartNames(context) {
+    const fromContext =
+      context && Array.isArray(context.lockedNames) ? context.lockedNames : [];
+    const fromSnapshot = amazonListsSnapshot
+      .filter((list) => list && list.access === "locked")
+      .map((list) => list.name);
+    const seen = new Set();
+    const names = [];
+    for (const raw of [...fromContext, ...fromSnapshot]) {
+      const name = String(raw || "").trim().replace(/\s+/g, " ");
+      if (!name || seen.has(name.toLowerCase())) continue;
+      seen.add(name.toLowerCase());
+      names.push(name.length > 48 ? `${name.slice(0, 47)}…` : name);
+    }
+    return names;
+  }
+
+  function formatLockedCartNames(names) {
+    const shown = names.slice(0, 3).map((name) => `“${name}”`);
+    if (names.length > 3) {
+      shown.push(t("popup_paywall_andMore", [names.length - 3]));
+    }
+    return shown.join(", ");
+  }
+
+  function openPaywall(trigger, context = {}) {
+    const lockedNames = lockedCartNames(context);
     if (trigger === "limit") {
-      // Derive from the entitlement rather than hard-coding — a changed
-      // FREE_CART_LIMIT must not leave this headline quietly lying.
-      const freeLimit = (currentEntitlement && currentEntitlement.limit) || 3;
-      $paywallTitle.textContent = t("popup_paywall_limitTitle", [freeLimit]);
-      $paywallSub.textContent = t("popup_paywall_limitSub");
+      $paywallTitle.textContent = t("popup_paywall_limitTitle");
+      $paywallSub.textContent = lockedNames.length
+        ? t("popup_paywall_limitSubLocked", [
+            formatLockedCartNames(lockedNames),
+          ])
+        : context.lockedCount > 0
+          ? t("popup_paywall_limitSubCount", [context.lockedCount])
+          : t("popup_paywall_limitSub");
     } else if (trigger === "renew") {
       $paywallTitle.textContent = t("popup_paywall_renewTitle");
-      $paywallSub.textContent = t("popup_paywall_renewSub");
+      $paywallSub.textContent = lockedNames.length
+        ? t("popup_paywall_renewSubLocked", [
+            formatLockedCartNames(lockedNames),
+          ])
+        : context.lockedCount > 0
+          ? t("popup_paywall_renewSubCount", [context.lockedCount])
+          : t("popup_paywall_renewSub");
     } else {
       $paywallTitle.textContent = t("popup_paywall_title");
       $paywallSub.textContent = t("popup_paywall_ctaSub");
@@ -2933,8 +2984,11 @@
 
     $paywallModal.hidden = false;
     $paywallModal.removeAttribute("inert");
-    // Move focus to the close button so screen readers announce the modal.
-    const closeBtn = $paywallModal.querySelector('[data-action="paywall-close"]');
+    // Move focus to "Maybe later" so screen readers announce the modal and
+    // an accidental Enter cannot start checkout.
+    const closeBtn = $paywallModal.querySelector(
+      'button[data-action="paywall-close"]',
+    );
     if (closeBtn) closeBtn.focus();
   }
 

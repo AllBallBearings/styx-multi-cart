@@ -837,11 +837,45 @@
 
         <div class="mc-paywall-plan">
           <ul class="mc-paywall-features">
-            <li data-i18n="popup_paywall_feature_unlimited"></li>
-            <li data-i18n="popup_paywall_feature_curated"></li>
-            <li data-i18n="popup_paywall_feature_cancelAnytime"></li>
+            <li data-i18n="popup_paywall_feature_everyList"></li>
+            <li data-i18n="popup_paywall_feature_addRightCart"></li>
+            <li data-i18n="popup_paywall_feature_sendAnyCart"></li>
           </ul>
         </div>
+
+        <div class="mc-modal-actions mc-paywall-actions">
+          <button
+            id="mc-paywall-cta-lifetime"
+            class="mc-btn mc-btn-primary mc-paywall-plan-btn mc-paywall-plan-recommended"
+            type="button"
+            data-action="paywall-upgrade"
+            data-plan="lifetime"
+          >
+            <span class="mc-paywall-recommended" data-i18n="popup_paywall_recommended"></span>
+            <span class="mc-paywall-btn-label" data-i18n="popup_paywall_lifetime"></span>
+            <span class="mc-paywall-btn-price" data-i18n="popup_paywall_lifetimePrice"></span>
+            <span class="mc-paywall-btn-sub" data-i18n="popup_paywall_lifetimeSub"></span>
+          </button>
+          <button
+            id="mc-paywall-cta-annual"
+            class="mc-btn mc-btn-ghost mc-paywall-plan-btn"
+            type="button"
+            data-action="paywall-upgrade"
+            data-plan="annual"
+          >
+            <span class="mc-paywall-btn-label" data-i18n="popup_paywall_annual"></span>
+            <span class="mc-paywall-btn-price" data-i18n="popup_paywall_annualPrice"></span>
+            <span class="mc-paywall-btn-sub" data-i18n="popup_paywall_annualSub"></span>
+          </button>
+          <button
+            class="mc-btn mc-btn-ghost"
+            type="button"
+            data-action="paywall-close"
+            data-i18n="popup_paywall_maybeLater"
+          ></button>
+        </div>
+
+        <p class="mc-paywall-trust" data-i18n="popup_paywall_trustNote"></p>
 
         <details class="mc-paywall-promo" id="mc-paywall-promo">
           <summary data-i18n="popup_paywall_haveCode"></summary>
@@ -871,34 +905,6 @@
           ></p>
         </details>
 
-        <div class="mc-modal-actions mc-paywall-actions">
-          <button
-            id="mc-paywall-cta-annual"
-            class="mc-btn mc-btn-primary mc-paywall-plan-btn"
-            type="button"
-            data-action="paywall-upgrade"
-            data-plan="annual"
-          >
-            <span class="mc-paywall-btn-label" data-i18n="popup_paywall_annual"></span>
-            <span class="mc-paywall-btn-price" data-i18n="popup_paywall_annualPrice"></span>
-          </button>
-          <button
-            id="mc-paywall-cta-lifetime"
-            class="mc-btn mc-btn-primary mc-paywall-plan-btn"
-            type="button"
-            data-action="paywall-upgrade"
-            data-plan="lifetime"
-          >
-            <span class="mc-paywall-btn-label" data-i18n="popup_paywall_lifetime"></span>
-            <span class="mc-paywall-btn-price" data-i18n="popup_paywall_lifetimePrice"></span>
-          </button>
-          <button
-            class="mc-btn mc-btn-ghost"
-            type="button"
-            data-action="paywall-close"
-            data-i18n="popup_paywall_maybeLater"
-          ></button>
-        </div>
         <p class="mc-paywall-legal-note" data-i18n="popup_paywall_renewalNote"></p>
         <p class="mc-paywall-legal-links">
           <a
