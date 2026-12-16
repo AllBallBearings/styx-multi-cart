@@ -1554,5 +1554,41 @@
   "popup_paywall_terms": {
     "message": "Terms of Use (EULA)",
     "description": "Link label under the paywall plan buttons."
+  },
+  "welcome_title": {
+    "message": "Amazonカートを、ついに思いどおりに",
+    "description": "Welcome page heading shown after install and from the toolbar fallback."
+  },
+  "welcome_intro": {
+    "message": "StyxはAmazonのページに表示されます。Amazonを開き、右下の丸いStyxボタンを探して、ワンクリックでカートを空にしたり保存したりできます。",
+    "description": "Welcome page intro explaining where Styx appears on Amazon."
+  },
+  "welcome_step_pin": {
+    "message": "見つけやすいよう、Styxをツールバーに固定してください。",
+    "description": "Welcome page step 1: pin the extension."
+  },
+  "welcome_step_open": {
+    "message": "Amazonカートを開いてください。",
+    "description": "Welcome page step 2: open the Amazon cart."
+  },
+  "welcome_step_act": {
+    "message": "カートを空にする、保存する、または保存したカートをチェックアウトに戻せます。",
+    "description": "Welcome page step 3: first cart action."
+  },
+  "welcome_freeNote": {
+    "message": "空にすることと保存は無料で無制限です。無料版には3つのカートが含まれ、Premiumでは無制限になります。",
+    "description": "Welcome page free/Premium summary."
+  },
+  "welcome_openCart": {
+    "message": "Amazonカートを開く",
+    "description": "Primary welcome page action opening the user's Amazon cart."
+  },
+  "welcome_seeHow": {
+    "message": "使い方を見る",
+    "description": "Secondary welcome page action linking to the product site."
+  },
+  "observer_guideSkip": {
+    "message": "ガイドをスキップ",
+    "description": "Button that skips the on-page onboarding guide."
   }
 }

@@ -1554,5 +1554,41 @@
   "popup_paywall_terms": {
     "message": "Terms of Use (EULA)",
     "description": "Link label under the paywall plan buttons."
+  },
+  "welcome_title": {
+    "message": "Your Amazon basket, finally under control",
+    "description": "Welcome page heading shown after install and from the toolbar fallback."
+  },
+  "welcome_intro": {
+    "message": "Styx lives on Amazon pages. Open Amazon, look for the round Styx button in the bottom-right, and clear or save your basket in one click.",
+    "description": "Welcome page intro explaining where Styx appears on Amazon."
+  },
+  "welcome_step_pin": {
+    "message": "Pin Styx to your toolbar so it is easy to find.",
+    "description": "Welcome page step 1: pin the extension."
+  },
+  "welcome_step_open": {
+    "message": "Open your Amazon basket.",
+    "description": "Welcome page step 2: open the Amazon cart."
+  },
+  "welcome_step_act": {
+    "message": "Clear it, save it, or send a saved cart back to checkout.",
+    "description": "Welcome page step 3: first cart action."
+  },
+  "welcome_freeNote": {
+    "message": "Clearing and saving are free and unlimited. Free includes 3 carts; Premium unlocks unlimited carts.",
+    "description": "Welcome page free/Premium summary."
+  },
+  "welcome_openCart": {
+    "message": "Open my Amazon basket",
+    "description": "Primary welcome page action opening the user's Amazon cart."
+  },
+  "welcome_seeHow": {
+    "message": "See how it works",
+    "description": "Secondary welcome page action linking to the product site."
+  },
+  "observer_guideSkip": {
+    "message": "Skip guide",
+    "description": "Button that skips the on-page onboarding guide."
   }
 }

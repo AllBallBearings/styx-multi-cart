@@ -1554,5 +1554,41 @@
   "popup_paywall_terms": {
     "message": "Terms of Use (EULA)",
     "description": "Link label under the paywall plan buttons."
+  },
+  "welcome_title": {
+    "message": "Votre panier Amazon, enfin sous contrôle",
+    "description": "Welcome page heading shown after install and from the toolbar fallback."
+  },
+  "welcome_intro": {
+    "message": "Styx apparaît sur les pages Amazon. Ouvrez Amazon, cherchez le bouton rond Styx en bas à droite, puis videz ou enregistrez votre panier en un clic.",
+    "description": "Welcome page intro explaining where Styx appears on Amazon."
+  },
+  "welcome_step_pin": {
+    "message": "Épinglez Styx à votre barre d’outils pour le retrouver facilement.",
+    "description": "Welcome page step 1: pin the extension."
+  },
+  "welcome_step_open": {
+    "message": "Ouvrez votre panier Amazon.",
+    "description": "Welcome page step 2: open the Amazon cart."
+  },
+  "welcome_step_act": {
+    "message": "Videz-le, enregistrez-le ou renvoyez un panier enregistré vers le paiement.",
+    "description": "Welcome page step 3: first cart action."
+  },
+  "welcome_freeNote": {
+    "message": "Vider et enregistrer sont gratuits et illimités. La version gratuite comprend 3 paniers ; Premium débloque les paniers illimités.",
+    "description": "Welcome page free/Premium summary."
+  },
+  "welcome_openCart": {
+    "message": "Ouvrir mon panier Amazon",
+    "description": "Primary welcome page action opening the user's Amazon cart."
+  },
+  "welcome_seeHow": {
+    "message": "Voir comment ça marche",
+    "description": "Secondary welcome page action linking to the product site."
+  },
+  "observer_guideSkip": {
+    "message": "Passer le guide",
+    "description": "Button that skips the on-page onboarding guide."
   }
 }
