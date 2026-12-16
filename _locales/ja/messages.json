@@ -668,42 +668,36 @@
     "message": "値を入力してください"
   },
   "popup_paywall_title": {
-    "message": "プレミアムにアップグレード"
+    "message": "用途ごとにカートを分けよう",
+    "description": "Paywall copy."
   },
   "popup_paywall_sub": {
-    "message": "無料の保存済みカートをすべて使い切っています。プレミアムなら、あなたの買い物スタイルに合わせてもっと保存できます。"
+    "message": "ギフト、食料品、仕事用品、家のプロジェクトを1つのチェックアウトに混ぜるのはやめましょう。Premiumでは、すべてのAmazonリストがアクティブなStyxカートになります。",
+    "description": "Paywall copy."
   },
   "popup_paywall_ctaSub": {
-    "message": "あなたの買い物スタイルに合わせて時間を節約 — ギフトリスト、再購入、特別な機会、見比べもまとめて。"
+    "message": "ギフト、食料品、仕事用品、家のプロジェクトを1つのチェックアウトに混ぜるのはやめましょう。Premiumでは、すべてのAmazonリストがアクティブなStyxカートになります。",
+    "description": "Paywall copy."
   },
   "popup_paywall_limitTitle": {
-    "message": "無料カート$1個をすべて使い切りました",
-    "placeholders": {
-      "1": {
-        "content": "$1"
-      }
-    }
+    "message": "すべてのカートを使えるように",
+    "description": "Paywall copy."
   },
   "popup_paywall_limitSub": {
-    "message": "プレミアムにアップグレードしてもっと保存しましょう — 既存のカートはそのまま変わりません。"
+    "message": "無料版には3つのカートが含まれます。Premiumでは、追加するすべてのカートが使えます。ギフト、食料品、仕事、家のプロジェクトをチェックアウトでも分けられます。",
+    "description": "Paywall copy."
   },
   "popup_paywall_renewTitle": {
-    "message": "おかえりなさい"
+    "message": "カートはそのまま残っています",
+    "description": "Paywall copy."
   },
   "popup_paywall_renewSub": {
-    "message": "プレミアムを更新すると、読み取り専用のカートが解除されます。保存したものはすべてそのまま残っています。"
-  },
-  "popup_paywall_feature_unlimited": {
-    "message": "無制限のカート（無料は3個まで）"
-  },
-  "popup_paywall_feature_curated": {
-    "message": "ギフト、再購入、特別な機会ごとに整理したリストを保持"
-  },
-  "popup_paywall_feature_cancelAnytime": {
-    "message": "いつでも解約可能 — 無料の3個分はそのまま表示されます"
+    "message": "Premiumを更新すると、ロックされたカートを再び使えます。無料の3つのカートとAmazonカートは、どちらでもそのまま使えます。",
+    "description": "Paywall copy."
   },
   "popup_paywall_haveCode": {
-    "message": "コードをお持ちですか？"
+    "message": "プロモコードをお持ちですか？",
+    "description": "Paywall copy."
   },
   "popup_paywall_promoCode": {
     "message": "プロモーションコード"
@@ -1125,37 +1119,28 @@
     "message": "リストを作成できませんでした。"
   },
   "observer_upgrade_limitTitle": {
-    "message": "カートの上限に達しました"
+    "message": "すべてのカートを使えるように",
+    "description": "Paywall copy."
   },
   "observer_upgrade_limitSub": {
-    "message": "無料プランの上限であるカート3個に達しました。プレミアムにアップグレードすると、カートを無制限に作成でき、完全な編集機能が使えます！"
+    "message": "無料版には3つのカートが含まれます。Premiumでは、追加するすべてのカートが使えます。ギフト、食料品、仕事、家のプロジェクトをチェックアウトでも分けられます。",
+    "description": "Paywall copy."
   },
   "observer_upgrade_renewTitle": {
-    "message": "プレミアムを更新"
+    "message": "カートはそのまま残っています",
+    "description": "Paywall copy."
   },
   "observer_upgrade_renewSub": {
-    "message": "このカートは無料プランでは読み取り専用です。プレミアムにアップグレードして、保存済みのすべてのカートに商品を追加できるようにしましょう！"
-  },
-  "observer_upgrade_feature_unlimited": {
-    "message": "無制限のカート"
-  },
-  "observer_upgrade_feature_fullEditing": {
-    "message": "編集、復元、名前変更、結合 — すべての機能をフル活用"
-  },
-  "observer_upgrade_feature_cancelAnytime": {
-    "message": "いつでも解約可能。カートは引き続き閲覧できます"
+    "message": "Premiumを更新すると、ロックされたカートを再び使えます。無料の3つのカートとAmazonカートは、どちらでもそのまま使えます。",
+    "description": "Paywall copy."
   },
   "observer_upgrade_premiumCartTitle": {
-    "message": "プレミアムカート"
+    "message": "すべてのカートを使えるように",
+    "description": "Paywall copy."
   },
   "observer_upgrade_premiumCartSub": {
-    "message": "このカートは無料プランではロックされています。アップグレードしてAmazonカートに送信し、すべてのカートのロックを解除しましょう。"
-  },
-  "observer_upgrade_feature_allCarts": {
-    "message": "Amazonリストのカートをすべて利用可能"
-  },
-  "observer_upgrade_feature_sendAny": {
-    "message": "どのカートもAmazonカートに送信可能"
+    "message": "このカートは無料プランでロックされています。Premiumではこのカートと他のすべてのカートが使え、どのカートもチェックアウトに戻せます。",
+    "description": "Paywall copy."
   },
   "observer_yourStyxCarts": {
     "message": "あなたのStyxカート"
@@ -2221,5 +2206,87 @@
   "popup_paywall_terms": {
     "message": "Terms of Use (EULA)",
     "description": "Link label under the paywall plan buttons."
+  },
+  "popup_paywall_limitSubLocked": {
+    "message": "無料版には3つのカートが含まれます。Premiumでは$1と、追加するすべてのカートが使えます。ギフト、食料品、仕事、家のプロジェクトをチェックアウトでも分けられます。",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_limitSubCount": {
+    "message": "無料版には3つのカートが含まれます。Premiumでは他の$1個のカートと、追加するすべてのカートが使えます。ギフト、食料品、仕事、家のプロジェクトをチェックアウトでも分けられます。",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_renewSubLocked": {
+    "message": "Premiumを更新すると、$1を再び使えます。無料の3つのカートとAmazonカートは、どちらでもそのまま使えます。",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_renewSubCount": {
+    "message": "Premiumを更新すると、他の$1個のカートを再び使えます。無料の3つのカートとAmazonカートは、どちらでもそのまま使えます。",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_feature_everyList": {
+    "message": "すべてのAmazonリストをStyxカートとして使う",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_feature_addRightCart": {
+    "message": "閲覧しながら正しいカートに商品を追加",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_feature_sendAnyCart": {
+    "message": "どのカートもワンステップでチェックアウトに戻す",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_recommended": {
+    "message": "おすすめ",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_lifetimeSub": {
+    "message": "一度だけの支払い。サブスクリプションを気にする必要はありません。",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_annualSub": {
+    "message": "毎年更新。いつでもキャンセルできます。",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_trustNote": {
+    "message": "カートはAmazonアカウントに残ります。Premiumが終了しても、空にすることと保存は無料のままです。ChromeではExtensionPay/Stripe、SafariではApp Storeによる安全なチェックアウトです。",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_andMore": {
+    "message": "ほか$1件",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "observer_upgrade_premiumCartSubLocked": {
+    "message": "Premiumでは$1と他のすべてのカートが使え、どのカートもチェックアウトに戻せます。",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
   }
 }

@@ -477,37 +477,36 @@
     "message": "Inserisci un valore"
   },
   "popup_paywall_title": {
-    "message": "Passa a Premium"
+    "message": "Un carrello per ogni occasione",
+    "description": "Paywall copy."
   },
   "popup_paywall_sub": {
-    "message": "Stai usando tutti i tuoi carrelli gratuiti salvati. Premium ti offre più spazio per fare acquisti a modo tuo."
+    "message": "Smetti di mescolare regali, spesa, materiale da lavoro e progetti per la casa in un unico pagamento. Premium trasforma ogni lista Amazon in un carrello Styx attivo.",
+    "description": "Paywall copy."
   },
   "popup_paywall_ctaSub": {
-    "message": "Risparmia tempo negli acquisti — liste regalo, riordini, occasioni, confronti fianco a fianco."
+    "message": "Smetti di mescolare regali, spesa, materiale da lavoro e progetti per la casa in un unico pagamento. Premium trasforma ogni lista Amazon in un carrello Styx attivo.",
+    "description": "Paywall copy."
   },
   "popup_paywall_limitTitle": {
-    "message": "Hai usato tutti i tuoi {{1}} carrelli gratuiti"
+    "message": "Tieni in gioco ogni carrello",
+    "description": "Paywall copy."
   },
   "popup_paywall_limitSub": {
-    "message": "Passa a Premium per salvarne di più — i tuoi carrelli esistenti restano esattamente come sono."
+    "message": "La versione gratuita include 3 carrelli. Premium sblocca ogni carrello aggiunto in seguito — regali, spesa, lavoro e progetti per la casa, tutti separati al pagamento.",
+    "description": "Paywall copy."
   },
   "popup_paywall_renewTitle": {
-    "message": "Bentornato/a"
+    "message": "I tuoi carrelli sono ancora qui",
+    "description": "Paywall copy."
   },
   "popup_paywall_renewSub": {
-    "message": "Rinnova Premium per sbloccare i tuoi carrelli di sola lettura. Tutto ciò che hai salvato è ancora qui ad aspettarti."
-  },
-  "popup_paywall_feature_unlimited": {
-    "message": "Carrelli illimitati (contro 3 gratuiti)"
-  },
-  "popup_paywall_feature_curated": {
-    "message": "Conserva liste curate per regali, riordini, occasioni"
-  },
-  "popup_paywall_feature_cancelAnytime": {
-    "message": "Annulla in qualsiasi momento — tutti i carrelli restano visibili con 3 gratuiti"
+    "message": "Rinnova Premium per riattivare i carrelli bloccati. I tuoi 3 carrelli gratuiti e il carrello Amazon continueranno a funzionare in ogni caso.",
+    "description": "Paywall copy."
   },
   "popup_paywall_haveCode": {
-    "message": "Hai un codice?"
+    "message": "Hai un codice promozionale?",
+    "description": "Paywall copy."
   },
   "popup_paywall_promoCode": {
     "message": "Codice promozionale"
@@ -861,37 +860,28 @@
     "message": "Impossibile creare la lista."
   },
   "observer_upgrade_limitTitle": {
-    "message": "Limite di carrelli raggiunto"
+    "message": "Tieni in gioco ogni carrello",
+    "description": "Paywall copy."
   },
   "observer_upgrade_limitSub": {
-    "message": "Hai raggiunto il limite gratuito di 3 carrelli. Passa a Premium per creare carrelli illimitati e sbloccare la modifica completa!"
+    "message": "La versione gratuita include 3 carrelli. Premium sblocca ogni carrello aggiunto in seguito — regali, spesa, lavoro e progetti per la casa, tutti separati al pagamento.",
+    "description": "Paywall copy."
   },
   "observer_upgrade_renewTitle": {
-    "message": "Rinnova Premium"
+    "message": "I tuoi carrelli sono ancora qui",
+    "description": "Paywall copy."
   },
   "observer_upgrade_renewSub": {
-    "message": "Questo carrello è di sola lettura nel piano gratuito. Passa a Premium per aggiungere articoli a tutti i tuoi carrelli salvati!"
-  },
-  "observer_upgrade_feature_unlimited": {
-    "message": "Carrelli illimitati"
-  },
-  "observer_upgrade_feature_fullEditing": {
-    "message": "Modifica, ripristina, rinomina, unisci — funzionalità completa"
-  },
-  "observer_upgrade_feature_cancelAnytime": {
-    "message": "Annulla in qualsiasi momento; i carrelli restano leggibili"
+    "message": "Rinnova Premium per riattivare i carrelli bloccati. I tuoi 3 carrelli gratuiti e il carrello Amazon continueranno a funzionare in ogni caso.",
+    "description": "Paywall copy."
   },
   "observer_upgrade_premiumCartTitle": {
-    "message": "Carrello Premium"
+    "message": "Tieni in gioco ogni carrello",
+    "description": "Paywall copy."
   },
   "observer_upgrade_premiumCartSub": {
-    "message": "Questo carrello è bloccato nel piano gratuito. Esegui l'upgrade per inviarlo al tuo carrello Amazon e sbloccare tutti i tuoi carrelli."
-  },
-  "observer_upgrade_feature_allCarts": {
-    "message": "Usa tutti i tuoi carrelli da liste Amazon"
-  },
-  "observer_upgrade_feature_sendAny": {
-    "message": "Invia qualsiasi carrello al tuo carrello Amazon"
+    "message": "Questo carrello è bloccato nel piano gratuito. Premium lo sblocca, insieme a tutti gli altri, per rimandare qualsiasi carrello al pagamento.",
+    "description": "Paywall copy."
   },
   "observer_yourStyxCarts": {
     "message": "I tuoi carrelli Styx"
@@ -1554,5 +1544,57 @@
   "popup_paywall_terms": {
     "message": "Terms of Use (EULA)",
     "description": "Link label under the paywall plan buttons."
+  },
+  "popup_paywall_limitSubLocked": {
+    "message": "La versione gratuita include 3 carrelli. Premium sblocca {{1}} e ogni carrello aggiunto in seguito — regali, spesa, lavoro e progetti per la casa, tutti separati al pagamento.",
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_limitSubCount": {
+    "message": "La versione gratuita include 3 carrelli. Premium sblocca gli altri {{1}} carrelli e ogni carrello aggiunto in seguito — regali, spesa, lavoro e progetti per la casa, tutti separati al pagamento.",
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_renewSubLocked": {
+    "message": "Rinnova Premium per riattivare {{1}}. I tuoi 3 carrelli gratuiti e il carrello Amazon continueranno a funzionare in ogni caso.",
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_renewSubCount": {
+    "message": "Rinnova Premium per riattivare gli altri {{1}} carrelli. I tuoi 3 carrelli gratuiti e il carrello Amazon continueranno a funzionare in ogni caso.",
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_feature_everyList": {
+    "message": "Usa ogni lista Amazon come carrello Styx",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_feature_addRightCart": {
+    "message": "Aggiungi gli articoli al carrello giusto mentre navighi",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_feature_sendAnyCart": {
+    "message": "Rimanda qualsiasi carrello al pagamento in una sola mossa",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_recommended": {
+    "message": "Consigliato",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_lifetimeSub": {
+    "message": "Paghi una volta. Nessun abbonamento da ricordare.",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_annualSub": {
+    "message": "Si rinnova ogni anno. Annulla quando vuoi.",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_trustNote": {
+    "message": "I tuoi carrelli restano nel tuo account Amazon. Svuotare e salvare resterà gratuito anche se Premium finisce. Pagamento sicuro tramite ExtensionPay/Stripe su Chrome o App Store su Safari.",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_andMore": {
+    "message": "e altri {{1}}",
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "observer_upgrade_premiumCartSubLocked": {
+    "message": "Premium sblocca {{1}} e tutti gli altri carrelli, per rimandare qualsiasi carrello al pagamento.",
+    "description": "Paywall copy. $1 is a locked cart name list or count."
   }
 }
