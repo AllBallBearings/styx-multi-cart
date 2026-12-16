@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Styx Multi-Cart</title>
+    <link rel="stylesheet" href="welcome.css" />
+  </head>
+  <body>
+    <main class="welcome-card">
+      <img
+        class="welcome-logo"
+        src="icons/icon128.png"
+        alt=""
+        width="72"
+        height="72"
+      />
+      <h1 data-i18n="welcome_title"></h1>
+      <p class="welcome-intro" data-i18n="welcome_intro"></p>
+      <ol class="welcome-steps">
+        <li data-i18n="welcome_step_pin"></li>
+        <li data-i18n="welcome_step_open"></li>
+        <li data-i18n="welcome_step_act"></li>
+      </ol>
+      <p class="welcome-note" data-i18n="welcome_freeNote"></p>
+      <div class="welcome-actions">
+        <a
+          id="welcome-open-cart"
+          class="welcome-btn welcome-btn-primary"
+          href="https://www.amazon.com/gp/cart/view.html"
+          data-i18n="welcome_openCart"
+        ></a>
+        <a
+          class="welcome-btn"
+          href="https://allballbearings.github.io/styx-multi-cart/"
+          data-i18n="welcome_seeHow"
+        ></a>
+      </div>
+    </main>
+    <script src="welcome.js"></script>
+  </body>
+</html>

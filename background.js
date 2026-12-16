@@ -504,14 +504,40 @@ importScripts("ExtPay.js");
   if (chrome.sidePanel && chrome.sidePanel.setPanelBehavior) {
     readSettings().then((s) => applyUiSurface(s.uiSurface)).catch(() => applyUiSurface("sidepanel"));
   }
+  function openWelcomePage(source) {
+    try {
+      const url = chrome.runtime.getURL(
+        `welcome.html?source=${encodeURIComponent(source)}`
+      );
+      const created = chrome.tabs.create({ url });
+      if (created && typeof created.catch === "function") {
+        created.catch(
+          (e) => console.error("[Styx Multi-Cart] welcome page failed to open:", e)
+        );
+      }
+    } catch (e) {
+      console.error("[Styx Multi-Cart] welcome page failed to open:", e);
+    }
+  }
+  if (chrome.runtime && chrome.runtime.onInstalled) {
+    chrome.runtime.onInstalled.addListener((details) => {
+      if (details && details.reason === "install") {
+        openWelcomePage("install");
+      }
+    });
+  }
   if (chrome.action && chrome.action.onClicked) {
     chrome.action.onClicked.addListener((tab) => {
-      if (!tab || tab.id == null) return;
+      if (!tab || tab.id == null) {
+        openWelcomePage("toolbar");
+        return;
+      }
       try {
         chrome.tabs.sendMessage(tab.id, { type: "MC_TOGGLE_FLOATING" }, () => {
-          void chrome.runtime.lastError;
+          if (chrome.runtime.lastError) openWelcomePage("toolbar");
         });
       } catch (_e) {
+        openWelcomePage("toolbar");
       }
     });
   }

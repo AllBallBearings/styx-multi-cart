@@ -2221,5 +2221,41 @@
   "popup_paywall_terms": {
     "message": "Terms of Use (EULA)",
     "description": "Link label under the paywall plan buttons."
+  },
+  "welcome_title": {
+    "message": "Dein Amazon-Warenkorb, endlich unter Kontrolle",
+    "description": "Welcome page heading shown after install and from the toolbar fallback."
+  },
+  "welcome_intro": {
+    "message": "Styx erscheint auf Amazon-Seiten. Öffne Amazon, suche unten rechts nach der runden Styx-Schaltfläche und leere oder speichere deinen Warenkorb mit einem Klick.",
+    "description": "Welcome page intro explaining where Styx appears on Amazon."
+  },
+  "welcome_step_pin": {
+    "message": "Hefte Styx an deine Symbolleiste, damit du es leicht findest.",
+    "description": "Welcome page step 1: pin the extension."
+  },
+  "welcome_step_open": {
+    "message": "Öffne deinen Amazon-Warenkorb.",
+    "description": "Welcome page step 2: open the Amazon cart."
+  },
+  "welcome_step_act": {
+    "message": "Leere ihn, speichere ihn oder sende einen gespeicherten Warenkorb zurück zur Kasse.",
+    "description": "Welcome page step 3: first cart action."
+  },
+  "welcome_freeNote": {
+    "message": "Leeren und Speichern sind kostenlos und unbegrenzt. Die kostenlose Version enthält 3 Warenkörbe; Premium schaltet unbegrenzte Warenkörbe frei.",
+    "description": "Welcome page free/Premium summary."
+  },
+  "welcome_openCart": {
+    "message": "Meinen Amazon-Warenkorb öffnen",
+    "description": "Primary welcome page action opening the user's Amazon cart."
+  },
+  "welcome_seeHow": {
+    "message": "So funktioniert es",
+    "description": "Secondary welcome page action linking to the product site."
+  },
+  "observer_guideSkip": {
+    "message": "Anleitung überspringen",
+    "description": "Button that skips the on-page onboarding guide."
   }
 }
