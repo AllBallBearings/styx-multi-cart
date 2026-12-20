@@ -4881,7 +4881,7 @@
         </div>
         <div class="styx-guide-actions">
           ${guidePage > 0 ? `<button class="styx-guide-btn" type="button" data-action="guide-back">${t("observer_back")}</button>` : ""}
-          <button class="styx-guide-btn" type="button" data-action="dismiss-guide">${t("observer_notNow")}</button>
+          <button class="styx-guide-btn" type="button" data-action="dismiss-guide">${t("observer_guideSkip")}</button>
           <span class="styx-guide-spacer"></span>
           <button class="styx-guide-btn styx-guide-btn-primary" type="button" data-action="${isLast ? "finish-guide" : "guide-next"}">${isLast ? t("observer_guideFinish") : t("observer_guideNext")}</button>
         </div>
@@ -5148,8 +5148,11 @@
 
     // Toolbar icon → background forwards this to toggle the modal.
     try {
-      chrome.runtime.onMessage.addListener((m) => {
-        if (m && m.type === "MC_TOGGLE_FLOATING") toggleModal();
+      chrome.runtime.onMessage.addListener((m, _sender, sendResponse) => {
+        if (m && m.type === "MC_TOGGLE_FLOATING") {
+          toggleModal();
+          sendResponse({ ok: true });
+        }
       });
     } catch (_e) { /* no runtime — ignore */ }
 

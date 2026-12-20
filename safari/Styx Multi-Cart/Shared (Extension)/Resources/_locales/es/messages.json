@@ -1596,5 +1596,41 @@
   "observer_upgrade_premiumCartSubLocked": {
     "message": "Premium desbloquea {{1}} y todos los demás carritos, para enviar cualquier carrito de vuelta al pago.",
     "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "welcome_title": {
+    "message": "Tu carrito de Amazon, por fin bajo control",
+    "description": "Welcome page heading shown after install and from the toolbar fallback."
+  },
+  "welcome_intro": {
+    "message": "Styx aparece en las páginas de Amazon. Abre Amazon, busca el botón redondo de Styx en la parte inferior derecha y vacía o guarda tu carrito con un clic.",
+    "description": "Welcome page intro explaining where Styx appears on Amazon."
+  },
+  "welcome_step_pin": {
+    "message": "Fija Styx en tu barra de herramientas para encontrarlo fácilmente.",
+    "description": "Welcome page step 1: pin the extension."
+  },
+  "welcome_step_open": {
+    "message": "Abre tu carrito de Amazon.",
+    "description": "Welcome page step 2: open the Amazon cart."
+  },
+  "welcome_step_act": {
+    "message": "Vacíalo, guárdalo o envía un carrito guardado de vuelta al pago.",
+    "description": "Welcome page step 3: first cart action."
+  },
+  "welcome_freeNote": {
+    "message": "Vaciar y guardar es gratis e ilimitado. La versión gratuita incluye 3 carritos; Premium desbloquea carritos ilimitados.",
+    "description": "Welcome page free/Premium summary."
+  },
+  "welcome_openCart": {
+    "message": "Abrir mi carrito de Amazon",
+    "description": "Primary welcome page action opening the user's Amazon cart."
+  },
+  "welcome_seeHow": {
+    "message": "Ver cómo funciona",
+    "description": "Secondary welcome page action linking to the product site."
+  },
+  "observer_guideSkip": {
+    "message": "Omitir la guía",
+    "description": "Button that skips the on-page onboarding guide."
   }
 }

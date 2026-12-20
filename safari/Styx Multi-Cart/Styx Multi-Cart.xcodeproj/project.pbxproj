@@ -54,6 +54,12 @@
 		C1C00BAD303A089200E11D0D /* StoreManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1C00BAC303A089200E11D0D /* StoreManager.swift */; };
 		C1C00BB2303A122C00E11D0D /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C1C00BB1303A122B00E11D0D /* StoreKit.framework */; };
 		C1C00BB4303A141D00E11D0D /* StyxMultiCart.storekit in Resources */ = {isa = PBXBuildFile; fileRef = C1C00BB3303A141D00E11D0D /* StyxMultiCart.storekit */; };
+		C1D430112FBBB5B6006F37EF /* welcome.html in Resources */ = {isa = PBXBuildFile; fileRef = C1D430012FBBB5B6006F37EF /* welcome.html */; };
+		C1D430212FBBB5B6006F37EF /* welcome.html in Resources */ = {isa = PBXBuildFile; fileRef = C1D430012FBBB5B6006F37EF /* welcome.html */; };
+		C1D430122FBBB5B6006F37EF /* welcome.css in Resources */ = {isa = PBXBuildFile; fileRef = C1D430022FBBB5B6006F37EF /* welcome.css */; };
+		C1D430222FBBB5B6006F37EF /* welcome.css in Resources */ = {isa = PBXBuildFile; fileRef = C1D430022FBBB5B6006F37EF /* welcome.css */; };
+		C1D430132FBBB5B6006F37EF /* welcome.js in Resources */ = {isa = PBXBuildFile; fileRef = C1D430032FBBB5B6006F37EF /* welcome.js */; };
+		C1D430232FBBB5B6006F37EF /* welcome.js in Resources */ = {isa = PBXBuildFile; fileRef = C1D430032FBBB5B6006F37EF /* welcome.js */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -137,6 +143,9 @@
 		C1C00BB3303A141D00E11D0D /* StyxMultiCart.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = StyxMultiCart.storekit; sourceTree = "<group>"; };
 		C1C4605E304BC4CF00D7B38E /* guide-assets */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "guide-assets"; path = "Resources/guide-assets"; sourceTree = "<group>"; };
 		C1C4605E304BC4CF00D7B39A /* _locales */ = {isa = PBXFileReference; lastKnownFileType = folder; name = _locales; path = Resources/_locales; sourceTree = "<group>"; };
+		C1D430012FBBB5B6006F37EF /* welcome.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = welcome.html; path = Resources/welcome.html; sourceTree = "<group>"; };
+		C1D430022FBBB5B6006F37EF /* welcome.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; name = welcome.css; path = Resources/welcome.css; sourceTree = "<group>"; };
+		C1D430032FBBB5B6006F37EF /* welcome.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = welcome.js; path = Resources/welcome.js; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -284,6 +293,9 @@
 				C1B0B1D72FBBB5B6006F37EF /* popup.css */,
 				C1B0B1D82FBBB5B6006F37EF /* content.js */,
 				C1B0B1F52FBBB5B6006F37EF /* ExtPay.js */,
+				C1D430012FBBB5B6006F37EF /* welcome.html */,
+				C1D430022FBBB5B6006F37EF /* welcome.css */,
+				C1D430032FBBB5B6006F37EF /* welcome.js */,
 			);
 			name = Resources;
 			path = "Shared (Extension)";
@@ -469,6 +481,9 @@
 				C1B0B1EC2FBBB5B6006F37EF /* icons in Resources */,
 				C1B0B1E72FBBB5B6006F37EF /* popup.js in Resources */,
 				C1B0B1F22FBBB5B6006F37EF /* ExtPay.js in Resources */,
+				C1D430132FBBB5B6006F37EF /* welcome.js in Resources */,
+				C1D430122FBBB5B6006F37EF /* welcome.css in Resources */,
+				C1D430112FBBB5B6006F37EF /* welcome.html in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -488,6 +503,9 @@
 				9874517D320AF958E9065499 /* _locales in Resources */,
 				C1B0B1DB2FBBB5B6006F37EF /* popup.js in Resources */,
 				C1B0B1F32FBBB5B6006F37EF /* ExtPay.js in Resources */,
+				C1D430232FBBB5B6006F37EF /* welcome.js in Resources */,
+				C1D430222FBBB5B6006F37EF /* welcome.css in Resources */,
+				C1D430212FBBB5B6006F37EF /* welcome.html in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
