@@ -712,13 +712,13 @@
     "message": "Annual"
   },
   "popup_paywall_annualPrice": {
-    "message": "$9.99 / yr"
+    "message": "$$9.99 / yr"
   },
   "popup_paywall_lifetime": {
     "message": "Lifetime"
   },
   "popup_paywall_lifetimePrice": {
-    "message": "$19.99 once"
+    "message": "$$19.99 once"
   },
   "popup_paywall_maybeLater": {
     "message": "Maybe later"

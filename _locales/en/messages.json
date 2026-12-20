@@ -875,7 +875,7 @@
     "description": "Label on the annual-subscription plan button."
   },
   "popup_paywall_annualPrice": {
-    "message": "$9.99 / yr",
+    "message": "$$9.99 / yr",
     "description": "Price on the annual-subscription plan button. Billing is USD-only via ExtensionPay — keep this as a literal USD figure in every locale, do not convert currency or attempt localized pricing."
   },
   "popup_paywall_lifetime": {
@@ -883,7 +883,7 @@
     "description": "Label on the one-time lifetime-purchase plan button."
   },
   "popup_paywall_lifetimePrice": {
-    "message": "$19.99 once",
+    "message": "$$19.99 once",
     "description": "Price on the lifetime plan button. Billing is USD-only via ExtensionPay — keep this as a literal USD figure in every locale, do not convert currency."
   },
   "popup_paywall_maybeLater": {

@@ -35,10 +35,13 @@ def convert(path):
                 if spec.get("content") != "$" + name:
                     sys.exit(f"{path}: {key}: placeholder {name!r} is not $-{name}")
             entry["message"] = re.sub(r"\$(\d)", r"{{\1}}", entry["message"])
-        # Any `$` still left is a literal dollar sign (e.g. "$9.99 / yr").
-        # Safari also eats `$9` / `$1` in those, printing ".99 / yr", so hide
-        # them behind {{D}}; t() turns it back into "$".
-        entry["message"] = entry["message"].replace("$", "{{D}}")
+        # Any `$` still left is a literal dollar sign (escaped as `$$` for
+        # Chrome, e.g. "$$9.99 / yr", or bare `$` in suffix-currency locales).
+        # Safari also eats `$9` / `$1`, printing ".99 / yr", so hide them
+        # behind a single {{D}}; t() turns it back into "$".
+        entry["message"] = (
+            entry["message"].replace("$$", "{{D}}").replace("$", "{{D}}")
+        )
 
     with open(path, "w", encoding="utf-8") as fh:
         json.dump(data, fh, ensure_ascii=False, indent=2)

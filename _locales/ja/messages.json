@@ -712,13 +712,13 @@
     "message": "年額"
   },
   "popup_paywall_annualPrice": {
-    "message": "$9.99 / 年"
+    "message": "$$9.99 / 年"
   },
   "popup_paywall_lifetime": {
     "message": "買い切り"
   },
   "popup_paywall_lifetimePrice": {
-    "message": "$19.99（1回のみ）"
+    "message": "$$19.99（1回のみ）"
   },
   "popup_paywall_maybeLater": {
     "message": "後で検討する"

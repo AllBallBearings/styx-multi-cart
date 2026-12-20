@@ -83,6 +83,12 @@ describe("paywall rewrite (#44)", () => {
       for (const key of keys) {
         expect(messages[key]?.message, `${locale}:${key}`).toBeTruthy();
       }
+      // Chrome's i18n parser treats unescaped $1-$9 as placeholders, turning
+      // "$9.99 / yr" into ".99 / yr" and "$19.99 once" into "9.99 once".
+      for (const priceKey of ["popup_paywall_annualPrice", "popup_paywall_lifetimePrice"]) {
+        const msg = messages[priceKey].message;
+        expect(msg, `${locale}:${priceKey}`).not.toMatch(/(?<!\$)\$\d/);
+      }
     }
   });
 });
