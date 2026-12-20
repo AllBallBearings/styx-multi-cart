@@ -1,13 +1,16 @@
 /**
- * welcome.js — first-run / toolbar-fallback extension page.
+ * welcome.js — lightweight first-run / toolbar-fallback bridge to Amazon.
  *
- * Keeps the welcome surface deliberately small: localize the copy and point
- * the primary action at the Amazon storefront that matches the browser UI
- * language. No storage, analytics, or new permissions.
+ * Localizes the copy, points the primary action at the Amazon storefront that
+ * matches the browser UI language, and (for returning users who have already
+ * dismissed the in-extension guide) offers a button to replay that guide on
+ * Amazon. No analytics or new permissions.
  */
 
 (function () {
   "use strict";
+
+  const GUIDE_SEEN_KEY = "styx.onboarding.v1";
 
   function t(key) {
     try {
@@ -42,6 +45,16 @@
     return `https://${host}/gp/cart/view.html`;
   }
 
+  async function hasSeenGuide() {
+    try {
+      const got = await chrome.storage.local.get(GUIDE_SEEN_KEY);
+      const state = got && got[GUIDE_SEEN_KEY];
+      return !!(state && typeof state === "object" && state.seenAt);
+    } catch (_e) {
+      return false;
+    }
+  }
+
   function init() {
     let uiLanguage = "";
     try {
@@ -56,8 +69,24 @@
       el.textContent = t(el.getAttribute("data-i18n"));
     });
 
+    const cartUrl = amazonCartUrl(uiLanguage);
     const openCart = document.getElementById("welcome-open-cart");
-    if (openCart) openCart.href = amazonCartUrl(uiLanguage);
+    if (openCart) openCart.href = cartUrl;
+
+    const showGuide = document.getElementById("welcome-show-guide");
+    if (showGuide) {
+      hasSeenGuide().then((seen) => {
+        if (seen) showGuide.hidden = false;
+      });
+      showGuide.addEventListener("click", async () => {
+        try {
+          await chrome.storage.local.remove(GUIDE_SEEN_KEY);
+        } catch (_e) {
+          /* ignore */
+        }
+        window.location.href = cartUrl;
+      });
+    }
   }
 
   if (typeof module !== "undefined" && module.exports) {

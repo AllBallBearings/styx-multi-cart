@@ -17,12 +17,7 @@
       />
       <h1 data-i18n="welcome_title"></h1>
       <p class="welcome-intro" data-i18n="welcome_intro"></p>
-      <ol class="welcome-steps">
-        <li data-i18n="welcome_step_pin"></li>
-        <li data-i18n="welcome_step_open"></li>
-        <li data-i18n="welcome_step_act"></li>
-      </ol>
-      <p class="welcome-note" data-i18n="welcome_freeNote"></p>
+      <p class="welcome-tip" data-i18n="welcome_step_pin"></p>
       <div class="welcome-actions">
         <a
           id="welcome-open-cart"
@@ -30,11 +25,13 @@
           href="https://www.amazon.com/gp/cart/view.html"
           data-i18n="welcome_openCart"
         ></a>
-        <a
+        <button
+          id="welcome-show-guide"
           class="welcome-btn"
-          href="https://allballbearings.github.io/styx-multi-cart/"
+          type="button"
           data-i18n="welcome_seeHow"
-        ></a>
+          hidden
+        ></button>
       </div>
     </main>
     <script src="welcome.js"></script>

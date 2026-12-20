@@ -28,6 +28,7 @@ describe("install welcome (#43)", () => {
     expect(backgroundSrc).toContain("chrome.runtime.lastError");
     expect(backgroundSrc).toContain('openWelcomePage("toolbar")');
     expect(backgroundBundle).toContain("welcome.html?source=");
+    expect(observerSrc).toContain("sendResponse({ ok: true })");
   });
 
   it("ships a localized, keyboard-friendly welcome page", () => {
@@ -35,18 +36,18 @@ describe("install welcome (#43)", () => {
       "welcome_title",
       "welcome_intro",
       "welcome_step_pin",
-      "welcome_step_open",
-      "welcome_step_act",
-      "welcome_freeNote",
       "welcome_openCart",
       "welcome_seeHow",
     ]) {
       expect(welcomeHtml).toContain(`data-i18n="${key}"`);
     }
     expect(welcomeHtml).toContain('id="welcome-open-cart"');
+    expect(welcomeHtml).toContain('id="welcome-show-guide"');
+    expect(welcomeHtml).not.toContain("allballbearings.github.io");
     expect(welcomeCss).toContain("prefers-color-scheme: dark");
     expect(welcomeCss).toContain(":focus-visible");
     expect(welcomeJs).toContain("chrome.i18n.getUILanguage");
+    expect(welcomeJs).toContain("styx.onboarding.v1");
     expect(welcomeJs).toContain("amazon.co.uk");
     expect(welcomeJs).toContain("amazon.co.jp");
   });

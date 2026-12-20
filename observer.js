@@ -5097,8 +5097,11 @@
 
     // Toolbar icon → background forwards this to toggle the modal.
     try {
-      chrome.runtime.onMessage.addListener((m) => {
-        if (m && m.type === "MC_TOGGLE_FLOATING") toggleModal();
+      chrome.runtime.onMessage.addListener((m, _sender, sendResponse) => {
+        if (m && m.type === "MC_TOGGLE_FLOATING") {
+          toggleModal();
+          sendResponse({ ok: true });
+        }
       });
     } catch (_e) { /* no runtime — ignore */ }
 

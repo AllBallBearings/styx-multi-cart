@@ -509,12 +509,37 @@ importScripts("ExtPay.js");
       const url = chrome.runtime.getURL(
         `welcome.html?source=${encodeURIComponent(source)}`
       );
-      const created = chrome.tabs.create({ url });
-      if (created && typeof created.catch === "function") {
-        created.catch(
-          (e) => console.error("[Styx Multi-Cart] welcome page failed to open:", e)
-        );
+      const openFresh = () => {
+        const created = chrome.tabs.create({ url });
+        if (created && typeof created.catch === "function") {
+          created.catch(
+            (e) => console.error("[Styx Multi-Cart] welcome page failed to open:", e)
+          );
+        }
+      };
+      if (chrome.tabs && typeof chrome.tabs.query === "function") {
+        const pattern = chrome.runtime.getURL("welcome.html*");
+        chrome.tabs.query({ url: pattern }, (tabs) => {
+          if (chrome.runtime.lastError || !Array.isArray(tabs) || tabs.length === 0) {
+            openFresh();
+            return;
+          }
+          const existing = tabs[0];
+          chrome.tabs.update(existing.id, { active: true, url }, () => {
+            if (chrome.runtime.lastError) {
+              openFresh();
+              return;
+            }
+            if (existing.windowId != null && chrome.windows && chrome.windows.update) {
+              chrome.windows.update(existing.windowId, { focused: true }, () => {
+                void chrome.runtime.lastError;
+              });
+            }
+          });
+        });
+        return;
       }
+      openFresh();
     } catch (e) {
       console.error("[Styx Multi-Cart] welcome page failed to open:", e);
     }
@@ -533,8 +558,10 @@ importScripts("ExtPay.js");
         return;
       }
       try {
-        chrome.tabs.sendMessage(tab.id, { type: "MC_TOGGLE_FLOATING" }, () => {
-          if (chrome.runtime.lastError) openWelcomePage("toolbar");
+        chrome.tabs.sendMessage(tab.id, { type: "MC_TOGGLE_FLOATING" }, (res) => {
+          if (chrome.runtime.lastError || !res || !res.ok) {
+            openWelcomePage("toolbar");
+          }
         });
       } catch (_e) {
         openWelcomePage("toolbar");
