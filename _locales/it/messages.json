@@ -2221,5 +2221,41 @@
   "popup_paywall_terms": {
     "message": "Terms of Use (EULA)",
     "description": "Link label under the paywall plan buttons."
+  },
+  "welcome_title": {
+    "message": "Il tuo carrello Amazon, finalmente sotto controllo",
+    "description": "Welcome page heading shown after install and from the toolbar fallback."
+  },
+  "welcome_intro": {
+    "message": "Styx appare sulle pagine Amazon. Apri Amazon, cerca il pulsante rotondo Styx in basso a destra e svuota o salva il carrello con un clic.",
+    "description": "Welcome page intro explaining where Styx appears on Amazon."
+  },
+  "welcome_step_pin": {
+    "message": "Fissa Styx alla barra degli strumenti per trovarlo facilmente.",
+    "description": "Welcome page step 1: pin the extension."
+  },
+  "welcome_step_open": {
+    "message": "Apri il tuo carrello Amazon.",
+    "description": "Welcome page step 2: open the Amazon cart."
+  },
+  "welcome_step_act": {
+    "message": "Svuotalo, salvalo o rimanda un carrello salvato al pagamento.",
+    "description": "Welcome page step 3: first cart action."
+  },
+  "welcome_freeNote": {
+    "message": "Svuotare e salvare è gratuito e illimitato. La versione gratuita include 3 carrelli; Premium sblocca carrelli illimitati.",
+    "description": "Welcome page free/Premium summary."
+  },
+  "welcome_openCart": {
+    "message": "Apri il mio carrello Amazon",
+    "description": "Primary welcome page action opening the user's Amazon cart."
+  },
+  "welcome_seeHow": {
+    "message": "Scopri come funziona",
+    "description": "Secondary welcome page action linking to the product site."
+  },
+  "observer_guideSkip": {
+    "message": "Salta la guida",
+    "description": "Button that skips the on-page onboarding guide."
   }
 }

@@ -35,6 +35,9 @@ FILES=(
   popup.html
   popup.css
   popup.js
+  welcome.html
+  welcome.css
+  welcome.js
   ExtPay.js
   LICENSE
   icons/icon16.png

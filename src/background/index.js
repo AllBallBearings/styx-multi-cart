@@ -601,21 +601,78 @@ if (chrome.sidePanel && chrome.sidePanel.setPanelBehavior) {
     .catch(() => applyUiSurface("sidepanel"));
 }
 
+// First-run welcome. Open it only for a fresh install — updates and reloads
+// must not interrupt existing users. The same page is the toolbar fallback
+// below, so a click away from Amazon always produces visible feedback.
+function openWelcomePage(source) {
+  try {
+    const url = chrome.runtime.getURL(
+      `welcome.html?source=${encodeURIComponent(source)}`,
+    );
+    const openFresh = () => {
+      const created = chrome.tabs.create({ url });
+      if (created && typeof created.catch === "function") {
+        created.catch((e) =>
+          console.error("[Styx Multi-Cart] welcome page failed to open:", e),
+        );
+      }
+    };
+    if (chrome.tabs && typeof chrome.tabs.query === "function") {
+      const pattern = chrome.runtime.getURL("welcome.html*");
+      chrome.tabs.query({ url: pattern }, (tabs) => {
+        if (chrome.runtime.lastError || !Array.isArray(tabs) || tabs.length === 0) {
+          openFresh();
+          return;
+        }
+        const existing = tabs[0];
+        chrome.tabs.update(existing.id, { active: true, url }, () => {
+          if (chrome.runtime.lastError) {
+            openFresh();
+            return;
+          }
+          if (existing.windowId != null && chrome.windows && chrome.windows.update) {
+            chrome.windows.update(existing.windowId, { focused: true }, () => {
+              void chrome.runtime.lastError;
+            });
+          }
+        });
+      });
+      return;
+    }
+    openFresh();
+  } catch (e) {
+    console.error("[Styx Multi-Cart] welcome page failed to open:", e);
+  }
+}
+
+if (chrome.runtime && chrome.runtime.onInstalled) {
+  chrome.runtime.onInstalled.addListener((details) => {
+    if (details && details.reason === "install") {
+      openWelcomePage("install");
+    }
+  });
+}
+
 // The UI is now an in-page floating modal (injected by observer.js on Amazon
 // pages) rather than a native side panel. With no default_popup and no
 // side_panel, clicking the toolbar icon fires action.onClicked — forward it to
 // the active tab's content script to toggle the modal. On tabs without
-// observer.js (non-Amazon) there's no receiver, so the message just no-ops.
+// observer.js (non-Amazon, or Amazon before site access is granted) there is
+// no receiver, so open the welcome/start page instead of silently no-oping.
 if (chrome.action && chrome.action.onClicked) {
   chrome.action.onClicked.addListener((tab) => {
-    if (!tab || tab.id == null) return;
+    if (!tab || tab.id == null) {
+      openWelcomePage("toolbar");
+      return;
+    }
     try {
-      chrome.tabs.sendMessage(tab.id, { type: "MC_TOGGLE_FLOATING" }, () => {
-        // Swallow "Receiving end does not exist" on tabs without the observer.
-        void chrome.runtime.lastError;
+      chrome.tabs.sendMessage(tab.id, { type: "MC_TOGGLE_FLOATING" }, (res) => {
+        if (chrome.runtime.lastError || !res || !res.ok) {
+          openWelcomePage("toolbar");
+        }
       });
     } catch (_e) {
-      /* ignore */
+      openWelcomePage("toolbar");
     }
   });
 }
