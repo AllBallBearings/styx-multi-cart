@@ -477,37 +477,36 @@
     "message": "Wert eingeben"
   },
   "popup_paywall_title": {
-    "message": "Auf Premium upgraden"
+    "message": "Ein Warenkorb für jeden Anlass",
+    "description": "Paywall copy."
   },
   "popup_paywall_sub": {
-    "message": "Sie nutzen bereits alle kostenlosen gespeicherten Warenkörbe. Premium bietet mehr Platz für Ihre Einkaufsweise."
+    "message": "Mische Geschenke, Lebensmittel, Arbeitsmaterial und Hausprojekte nicht mehr in einer Bestellung. Premium macht jede Amazon-Liste zu einem aktiven Styx-Warenkorb.",
+    "description": "Paywall copy."
   },
   "popup_paywall_ctaSub": {
-    "message": "Sparen Sie mehr Zeit bei Ihrem Einkauf — Geschenklisten, Nachbestellungen, Anlässe, Vergleiche nebeneinander."
+    "message": "Mische Geschenke, Lebensmittel, Arbeitsmaterial und Hausprojekte nicht mehr in einer Bestellung. Premium macht jede Amazon-Liste zu einem aktiven Styx-Warenkorb.",
+    "description": "Paywall copy."
   },
   "popup_paywall_limitTitle": {
-    "message": "Sie haben alle {{1}} kostenlosen Warenkörbe genutzt"
+    "message": "Behalte jeden Warenkorb im Spiel",
+    "description": "Paywall copy."
   },
   "popup_paywall_limitSub": {
-    "message": "Upgraden Sie auf Premium, um mehr zu speichern — Ihre bestehenden Warenkörbe bleiben unverändert."
+    "message": "Kostenlos sind 3 Warenkörbe enthalten. Premium schaltet jeden weiteren Warenkorb frei — Geschenke, Lebensmittel, Arbeit und Hausprojekte, alle getrennt an der Kasse.",
+    "description": "Paywall copy."
   },
   "popup_paywall_renewTitle": {
-    "message": "Willkommen zurück"
+    "message": "Deine Warenkörbe sind noch da",
+    "description": "Paywall copy."
   },
   "popup_paywall_renewSub": {
-    "message": "Premium erneuern, um Ihre schreibgeschützten Warenkörbe freizuschalten. Alles Gespeicherte wartet noch hier auf Sie."
-  },
-  "popup_paywall_feature_unlimited": {
-    "message": "Unbegrenzte Warenkörbe (statt 3 kostenlos)"
-  },
-  "popup_paywall_feature_curated": {
-    "message": "Kuratierte Listen für Geschenke, Nachbestellungen, Anlässe behalten"
-  },
-  "popup_paywall_feature_cancelAnytime": {
-    "message": "Jederzeit kündbar — alle Warenkörbe bleiben mit 3 kostenlosen sichtbar"
+    "message": "Verlängere Premium, um deine gesperrten Warenkörbe wieder zu aktivieren. Deine 3 kostenlosen Warenkörbe und dein Amazon-Warenkorb funktionieren so oder so weiter.",
+    "description": "Paywall copy."
   },
   "popup_paywall_haveCode": {
-    "message": "Haben Sie einen Code?"
+    "message": "Hast du einen Promo-Code?",
+    "description": "Paywall copy."
   },
   "popup_paywall_promoCode": {
     "message": "Aktionscode"
@@ -861,37 +860,28 @@
     "message": "Liste konnte nicht erstellt werden."
   },
   "observer_upgrade_limitTitle": {
-    "message": "Warenkorb-Limit erreicht"
+    "message": "Behalte jeden Warenkorb im Spiel",
+    "description": "Paywall copy."
   },
   "observer_upgrade_limitSub": {
-    "message": "Sie haben das kostenlose Limit von 3 Warenkörben erreicht. Upgraden Sie auf Premium für unbegrenzte Warenkörbe und volle Bearbeitung!"
+    "message": "Kostenlos sind 3 Warenkörbe enthalten. Premium schaltet jeden weiteren Warenkorb frei — Geschenke, Lebensmittel, Arbeit und Hausprojekte, alle getrennt an der Kasse.",
+    "description": "Paywall copy."
   },
   "observer_upgrade_renewTitle": {
-    "message": "Premium erneuern"
+    "message": "Deine Warenkörbe sind noch da",
+    "description": "Paywall copy."
   },
   "observer_upgrade_renewSub": {
-    "message": "Dieser Warenkorb ist im kostenlosen Plan nur lesbar. Upgraden Sie auf Premium, um Artikel zu allen gespeicherten Warenkörben hinzuzufügen!"
-  },
-  "observer_upgrade_feature_unlimited": {
-    "message": "Unbegrenzte Warenkörbe"
-  },
-  "observer_upgrade_feature_fullEditing": {
-    "message": "Bearbeiten, wiederherstellen, umbenennen, zusammenführen — voller Funktionsumfang"
-  },
-  "observer_upgrade_feature_cancelAnytime": {
-    "message": "Jederzeit kündbar; Warenkörbe bleiben lesbar"
+    "message": "Verlängere Premium, um deine gesperrten Warenkörbe wieder zu aktivieren. Deine 3 kostenlosen Warenkörbe und dein Amazon-Warenkorb funktionieren so oder so weiter.",
+    "description": "Paywall copy."
   },
   "observer_upgrade_premiumCartTitle": {
-    "message": "Premium-Warenkorb"
+    "message": "Behalte jeden Warenkorb im Spiel",
+    "description": "Paywall copy."
   },
   "observer_upgrade_premiumCartSub": {
-    "message": "Dieser Warenkorb ist im kostenlosen Plan gesperrt. Upgraden Sie, um ihn in Ihren Amazon-Warenkorb zu senden und alle Warenkörbe freizuschalten."
-  },
-  "observer_upgrade_feature_allCarts": {
-    "message": "Alle Ihre Amazon-Listen-Warenkörbe nutzen"
-  },
-  "observer_upgrade_feature_sendAny": {
-    "message": "Jeden Warenkorb in Ihren Amazon-Warenkorb senden"
+    "message": "Dieser Warenkorb ist im kostenlosen Plan gesperrt. Premium schaltet ihn und jeden anderen Warenkorb frei, damit du jeden Warenkorb zurück zur Kasse senden kannst.",
+    "description": "Paywall copy."
   },
   "observer_yourStyxCarts": {
     "message": "Ihre Styx-Warenkörbe"
@@ -1554,6 +1544,58 @@
   "popup_paywall_terms": {
     "message": "Terms of Use (EULA)",
     "description": "Link label under the paywall plan buttons."
+  },
+  "popup_paywall_limitSubLocked": {
+    "message": "Kostenlos sind 3 Warenkörbe enthalten. Premium schaltet {{1}} und jeden weiteren Warenkorb frei — Geschenke, Lebensmittel, Arbeit und Hausprojekte, alle getrennt an der Kasse.",
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_limitSubCount": {
+    "message": "Kostenlos sind 3 Warenkörbe enthalten. Premium schaltet deine anderen {{1}} Warenkörbe und jeden weiteren frei — Geschenke, Lebensmittel, Arbeit und Hausprojekte, alle getrennt an der Kasse.",
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_renewSubLocked": {
+    "message": "Verlängere Premium, um {{1}} wieder zu aktivieren. Deine 3 kostenlosen Warenkörbe und dein Amazon-Warenkorb funktionieren so oder so weiter.",
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_renewSubCount": {
+    "message": "Verlängere Premium, um deine anderen {{1}} Warenkörbe wieder zu aktivieren. Deine 3 kostenlosen Warenkörbe und dein Amazon-Warenkorb funktionieren so oder so weiter.",
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_feature_everyList": {
+    "message": "Nutze jede Amazon-Liste als Styx-Warenkorb",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_feature_addRightCart": {
+    "message": "Füge Artikel beim Stöbern in den richtigen Warenkorb hinzu",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_feature_sendAnyCart": {
+    "message": "Sende jeden Warenkorb mit einem Schritt zurück zur Kasse",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_recommended": {
+    "message": "Empfohlen",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_lifetimeSub": {
+    "message": "Einmal zahlen. Kein Abo, an das du denken musst.",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_annualSub": {
+    "message": "Verlängert sich jährlich. Jederzeit kündbar.",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_trustNote": {
+    "message": "Deine Warenkörbe bleiben in deinem Amazon-Konto. Leeren und Speichern bleiben kostenlos, auch wenn Premium endet. Sicherer Checkout über ExtensionPay/Stripe in Chrome oder den App Store in Safari.",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_andMore": {
+    "message": "und {{1}} weitere",
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "observer_upgrade_premiumCartSubLocked": {
+    "message": "Premium schaltet {{1}} und jeden anderen Warenkorb frei, damit du jeden Warenkorb zurück zur Kasse senden kannst.",
+    "description": "Paywall copy. $1 is a locked cart name list or count."
   },
   "welcome_title": {
     "message": "Dein Amazon-Warenkorb, endlich unter Kontrolle",

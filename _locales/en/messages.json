@@ -827,52 +827,35 @@
     "description": "Fallback title for the generic text-input prompt dialog when no specific title is supplied."
   },
   "popup_paywall_title": {
-    "message": "Upgrade to Premium",
+    "message": "One cart for every occasion",
     "description": "Default paywall modal title (shown for the generic 'cta' trigger and as the settings-modal heading equivalent)."
   },
   "popup_paywall_sub": {
-    "message": "You're using all your free saved carts. Premium unlocks more space for how you actually shop.",
+    "message": "Stop mixing gifts, groceries, work supplies, and home projects in one checkout. Premium makes every Amazon list an active Styx cart.",
     "description": "Static paywall subtitle baked into the HTML before JS sets a trigger-specific one; rarely visible but keep translated for consistency."
   },
   "popup_paywall_ctaSub": {
-    "message": "Save more of how you actually shop — gift lists, restocks, occasions, side-by-side comparisons.",
+    "message": "Stop mixing gifts, groceries, work supplies, and home projects in one checkout. Premium makes every Amazon list an active Styx cart.",
     "description": "Paywall subtitle shown when the user clicks a generic Upgrade button (not triggered by hitting the free limit or renewing)."
   },
   "popup_paywall_limitTitle": {
-    "message": "You've used all $1 free carts",
-    "description": "Paywall title shown when the user hits the free-tier cart limit. $1 is the free limit number (currently 3).",
-    "placeholders": {
-      "1": {
-        "content": "$1"
-      }
-    }
+    "message": "Keep every cart in play",
+    "description": "Paywall title shown when the user hits the free-tier cart limit. $1 is the free limit number (currently 3)."
   },
   "popup_paywall_limitSub": {
-    "message": "Upgrade to Premium to save more — your existing carts stay exactly as they are.",
+    "message": "Free includes 3 carts. Premium unlocks every cart you add next — gifts, groceries, work, home projects, all separate at checkout.",
     "description": "Paywall subtitle shown when the user hits the free-tier limit."
   },
   "popup_paywall_renewTitle": {
-    "message": "Welcome back",
+    "message": "Your carts are still here",
     "description": "Paywall title shown when renewing a lapsed Premium subscription."
   },
   "popup_paywall_renewSub": {
-    "message": "Renew Premium to unlock your read-only carts. Everything you saved is still here, waiting.",
+    "message": "Renew Premium to make your locked carts active again. Your 3 free carts and your live Amazon cart keep working either way.",
     "description": "Paywall subtitle shown when renewing a lapsed subscription."
   },
-  "popup_paywall_feature_unlimited": {
-    "message": "Unlimited carts (vs. 3 free)",
-    "description": "First bullet point in the paywall's feature list."
-  },
-  "popup_paywall_feature_curated": {
-    "message": "Keep curated lists for gifts, restocks, occasions",
-    "description": "Second bullet point in the paywall's feature list."
-  },
-  "popup_paywall_feature_cancelAnytime": {
-    "message": "Cancel anytime — all carts stay visible with 3 free",
-    "description": "Third bullet point in the paywall's feature list."
-  },
   "popup_paywall_haveCode": {
-    "message": "Have a code?",
+    "message": "Have a promo code?",
     "description": "Collapsed <summary> label that expands the promo-code redemption form."
   },
   "popup_paywall_promoCode": {
@@ -892,7 +875,7 @@
     "description": "Label on the annual-subscription plan button."
   },
   "popup_paywall_annualPrice": {
-    "message": "$9.99 / yr",
+    "message": "$$9.99 / yr",
     "description": "Price on the annual-subscription plan button. Billing is USD-only via ExtensionPay — keep this as a literal USD figure in every locale, do not convert currency or attempt localized pricing."
   },
   "popup_paywall_lifetime": {
@@ -900,7 +883,7 @@
     "description": "Label on the one-time lifetime-purchase plan button."
   },
   "popup_paywall_lifetimePrice": {
-    "message": "$19.99 once",
+    "message": "$$19.99 once",
     "description": "Price on the lifetime plan button. Billing is USD-only via ExtensionPay — keep this as a literal USD figure in every locale, do not convert currency."
   },
   "popup_paywall_maybeLater": {
@@ -1412,48 +1395,28 @@
     "description": "Error message when creating a new Amazon list/cart fails."
   },
   "observer_upgrade_limitTitle": {
-    "message": "Cart Limit Reached",
+    "message": "Keep every cart in play",
     "description": "Title of the on-page upgrade overlay shown when the free-tier cart limit is hit."
   },
   "observer_upgrade_limitSub": {
-    "message": "You've reached the free limit of 3 carts. Upgrade to Premium to create unlimited carts and unlock full editing!",
+    "message": "Free includes 3 carts. Premium unlocks every cart you add next — gifts, groceries, work, home projects, all separate at checkout.",
     "description": "Subtitle of the on-page upgrade overlay for the cart-limit trigger."
   },
   "observer_upgrade_renewTitle": {
-    "message": "Renew Premium",
+    "message": "Your carts are still here",
     "description": "Title of the on-page upgrade overlay shown when clicking a locked (lapsed-Premium) cart row."
   },
   "observer_upgrade_renewSub": {
-    "message": "This cart is read-only on the free plan. Upgrade to Premium to add items to all your saved carts!",
+    "message": "Renew Premium to make your locked carts active again. Your 3 free carts and your live Amazon cart keep working either way.",
     "description": "Subtitle of the on-page upgrade overlay for the renew trigger."
   },
-  "observer_upgrade_feature_unlimited": {
-    "message": "Unlimited carts",
-    "description": "Feature bullet in the on-page upgrade overlay."
-  },
-  "observer_upgrade_feature_fullEditing": {
-    "message": "Edit, restore, rename, merge — full functionality",
-    "description": "Feature bullet in the on-page upgrade overlay."
-  },
-  "observer_upgrade_feature_cancelAnytime": {
-    "message": "Cancel anytime; carts stay readable",
-    "description": "Feature bullet in the on-page upgrade overlay."
-  },
   "observer_upgrade_premiumCartTitle": {
-    "message": "Premium cart",
+    "message": "Keep every cart in play",
     "description": "Title of the on-page upgrade overlay shown from the wishlist 'Send All' button when the list is locked."
   },
   "observer_upgrade_premiumCartSub": {
-    "message": "This cart is locked on the free plan. Upgrade to send it to your Amazon cart and unlock all your carts.",
+    "message": "This cart is locked on the free plan. Premium unlocks it and every other cart, so you can send any cart back to checkout.",
     "description": "Subtitle of the wishlist-page upgrade overlay."
-  },
-  "observer_upgrade_feature_allCarts": {
-    "message": "Use all your Amazon-list carts",
-    "description": "Feature bullet in the wishlist-page upgrade overlay. Keep 'all' emphasized (wrapped in bold) if the target language's phrasing allows it naturally."
-  },
-  "observer_upgrade_feature_sendAny": {
-    "message": "Send any cart to your Amazon cart",
-    "description": "Feature bullet in the wishlist-page upgrade overlay."
   },
   "observer_yourStyxCarts": {
     "message": "Your Styx Carts",
@@ -2729,6 +2692,88 @@
   "popup_paywall_terms": {
     "message": "Terms of Use (EULA)",
     "description": "Link label under the paywall plan buttons."
+  },
+  "popup_paywall_limitSubLocked": {
+    "message": "Free includes 3 carts. Premium unlocks $1 and every cart you add next — gifts, groceries, work, home projects, all separate at checkout.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_limitSubCount": {
+    "message": "Free includes 3 carts. Premium unlocks your other $1 carts and every cart you add next — gifts, groceries, work, home projects, all separate at checkout.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_renewSubLocked": {
+    "message": "Renew Premium to make $1 active again. Your 3 free carts and your live Amazon cart keep working either way.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_renewSubCount": {
+    "message": "Renew Premium to make your other $1 carts active again. Your 3 free carts and your live Amazon cart keep working either way.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_feature_everyList": {
+    "message": "Use every Amazon list as a Styx cart",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_feature_addRightCart": {
+    "message": "Add items to the right cart while you browse",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_feature_sendAnyCart": {
+    "message": "Send any cart back to checkout in one move",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_recommended": {
+    "message": "Recommended",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_lifetimeSub": {
+    "message": "Pay once. No subscription to remember.",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_annualSub": {
+    "message": "Renews yearly. Cancel anytime.",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_trustNote": {
+    "message": "Your carts stay in your Amazon account. Clearing and saving remain free even if Premium ends. Secure checkout via ExtensionPay/Stripe on Chrome or the App Store on Safari.",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_andMore": {
+    "message": "and $1 more",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "observer_upgrade_premiumCartSubLocked": {
+    "message": "Premium unlocks $1 and every other cart, so you can send any cart back to checkout.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
   },
   "welcome_title": {
     "message": "Your Amazon cart, finally under control",

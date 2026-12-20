@@ -668,42 +668,36 @@
     "message": "Ingresa un valor"
   },
   "popup_paywall_title": {
-    "message": "Mejorar a Premium"
+    "message": "Un carrito para cada ocasión",
+    "description": "Paywall copy."
   },
   "popup_paywall_sub": {
-    "message": "Estás usando todos tus carritos gratuitos guardados. Premium te da más espacio para comprar a tu manera."
+    "message": "Deja de mezclar regalos, compras, material de trabajo y proyectos del hogar en un solo pago. Premium convierte cada lista de Amazon en un carrito Styx activo.",
+    "description": "Paywall copy."
   },
   "popup_paywall_ctaSub": {
-    "message": "Ahorra más tiempo comprando a tu manera — listas de regalos, reposiciones, ocasiones, comparaciones lado a lado."
+    "message": "Deja de mezclar regalos, compras, material de trabajo y proyectos del hogar en un solo pago. Premium convierte cada lista de Amazon en un carrito Styx activo.",
+    "description": "Paywall copy."
   },
   "popup_paywall_limitTitle": {
-    "message": "Has usado tus $1 carritos gratuitos",
-    "placeholders": {
-      "1": {
-        "content": "$1"
-      }
-    }
+    "message": "Mantén cada carrito en juego",
+    "description": "Paywall copy."
   },
   "popup_paywall_limitSub": {
-    "message": "Mejora a Premium para guardar más — tus carritos actuales permanecen exactamente igual."
+    "message": "La versión gratuita incluye 3 carritos. Premium desbloquea cada carrito que añadas después: regalos, compras, trabajo y proyectos del hogar, todos separados al pagar.",
+    "description": "Paywall copy."
   },
   "popup_paywall_renewTitle": {
-    "message": "Bienvenido/a de nuevo"
+    "message": "Tus carritos siguen aquí",
+    "description": "Paywall copy."
   },
   "popup_paywall_renewSub": {
-    "message": "Renueva Premium para desbloquear tus carritos de solo lectura. Todo lo que guardaste sigue aquí, esperando."
-  },
-  "popup_paywall_feature_unlimited": {
-    "message": "Carritos ilimitados (frente a 3 gratis)"
-  },
-  "popup_paywall_feature_curated": {
-    "message": "Conserva listas organizadas para regalos, reposiciones y ocasiones"
-  },
-  "popup_paywall_feature_cancelAnytime": {
-    "message": "Cancela cuando quieras — todos los carritos siguen visibles con 3 gratis"
+    "message": "Renueva Premium para reactivar tus carritos bloqueados. Tus 3 carritos gratuitos y tu carrito de Amazon seguirán funcionando en cualquier caso.",
+    "description": "Paywall copy."
   },
   "popup_paywall_haveCode": {
-    "message": "¿Tienes un código?"
+    "message": "¿Tienes un código promocional?",
+    "description": "Paywall copy."
   },
   "popup_paywall_promoCode": {
     "message": "Código promocional"
@@ -1125,37 +1119,28 @@
     "message": "No se pudo crear la lista."
   },
   "observer_upgrade_limitTitle": {
-    "message": "Límite de carritos alcanzado"
+    "message": "Mantén cada carrito en juego",
+    "description": "Paywall copy."
   },
   "observer_upgrade_limitSub": {
-    "message": "Has alcanzado el límite gratuito de 3 carritos. ¡Mejora a Premium para crear carritos ilimitados y desbloquear la edición completa!"
+    "message": "La versión gratuita incluye 3 carritos. Premium desbloquea cada carrito que añadas después: regalos, compras, trabajo y proyectos del hogar, todos separados al pagar.",
+    "description": "Paywall copy."
   },
   "observer_upgrade_renewTitle": {
-    "message": "Renovar Premium"
+    "message": "Tus carritos siguen aquí",
+    "description": "Paywall copy."
   },
   "observer_upgrade_renewSub": {
-    "message": "Este carrito es de solo lectura en el plan gratuito. ¡Mejora a Premium para añadir artículos a todos tus carritos guardados!"
-  },
-  "observer_upgrade_feature_unlimited": {
-    "message": "Carritos ilimitados"
-  },
-  "observer_upgrade_feature_fullEditing": {
-    "message": "Editar, restaurar, renombrar, combinar — funcionalidad completa"
-  },
-  "observer_upgrade_feature_cancelAnytime": {
-    "message": "Cancela cuando quieras; los carritos siguen siendo legibles"
+    "message": "Renueva Premium para reactivar tus carritos bloqueados. Tus 3 carritos gratuitos y tu carrito de Amazon seguirán funcionando en cualquier caso.",
+    "description": "Paywall copy."
   },
   "observer_upgrade_premiumCartTitle": {
-    "message": "Carrito Premium"
+    "message": "Mantén cada carrito en juego",
+    "description": "Paywall copy."
   },
   "observer_upgrade_premiumCartSub": {
-    "message": "Este carrito está bloqueado en el plan gratuito. Mejora para enviarlo a tu carrito de Amazon y desbloquear todos tus carritos."
-  },
-  "observer_upgrade_feature_allCarts": {
-    "message": "Usa todos tus carritos de listas de Amazon"
-  },
-  "observer_upgrade_feature_sendAny": {
-    "message": "Envía cualquier carrito a tu carrito de Amazon"
+    "message": "Este carrito está bloqueado en el plan gratuito. Premium lo desbloquea, junto con todos los demás, para enviar cualquier carrito de vuelta al pago.",
+    "description": "Paywall copy."
   },
   "observer_yourStyxCarts": {
     "message": "Tus carritos Styx"
@@ -2221,6 +2206,88 @@
   "popup_paywall_terms": {
     "message": "Terms of Use (EULA)",
     "description": "Link label under the paywall plan buttons."
+  },
+  "popup_paywall_limitSubLocked": {
+    "message": "La versión gratuita incluye 3 carritos. Premium desbloquea $1 y cada carrito que añadas después: regalos, compras, trabajo y proyectos del hogar, todos separados al pagar.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_limitSubCount": {
+    "message": "La versión gratuita incluye 3 carritos. Premium desbloquea tus otros $1 carritos y cada carrito que añadas después: regalos, compras, trabajo y proyectos del hogar, todos separados al pagar.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_renewSubLocked": {
+    "message": "Renueva Premium para reactivar $1. Tus 3 carritos gratuitos y tu carrito de Amazon seguirán funcionando en cualquier caso.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_renewSubCount": {
+    "message": "Renueva Premium para reactivar tus otros $1 carritos. Tus 3 carritos gratuitos y tu carrito de Amazon seguirán funcionando en cualquier caso.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_feature_everyList": {
+    "message": "Usa cada lista de Amazon como carrito Styx",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_feature_addRightCart": {
+    "message": "Añade artículos al carrito correcto mientras navegas",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_feature_sendAnyCart": {
+    "message": "Envía cualquier carrito de vuelta al pago en un solo paso",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_recommended": {
+    "message": "Recomendado",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_lifetimeSub": {
+    "message": "Paga una vez. Sin suscripción que recordar.",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_annualSub": {
+    "message": "Se renueva cada año. Cancela cuando quieras.",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_trustNote": {
+    "message": "Tus carritos permanecen en tu cuenta de Amazon. Vaciar y guardar seguirá siendo gratis aunque Premium termine. Pago seguro con ExtensionPay/Stripe en Chrome o la App Store en Safari.",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_andMore": {
+    "message": "y $1 más",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "observer_upgrade_premiumCartSubLocked": {
+    "message": "Premium desbloquea $1 y todos los demás carritos, para enviar cualquier carrito de vuelta al pago.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
   },
   "welcome_title": {
     "message": "Tu carrito de Amazon, por fin bajo control",

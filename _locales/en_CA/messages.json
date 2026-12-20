@@ -668,42 +668,36 @@
     "message": "Enter a value"
   },
   "popup_paywall_title": {
-    "message": "Upgrade to Premium"
+    "message": "One cart for every occasion",
+    "description": "Paywall copy."
   },
   "popup_paywall_sub": {
-    "message": "You're using all your free saved carts. Premium unlocks more space for how you actually shop."
+    "message": "Stop mixing gifts, groceries, work supplies, and home projects in one checkout. Premium makes every Amazon list an active Styx cart.",
+    "description": "Paywall copy."
   },
   "popup_paywall_ctaSub": {
-    "message": "Save more of how you actually shop — gift lists, restocks, occasions, side-by-side comparisons."
+    "message": "Stop mixing gifts, groceries, work supplies, and home projects in one checkout. Premium makes every Amazon list an active Styx cart.",
+    "description": "Paywall copy."
   },
   "popup_paywall_limitTitle": {
-    "message": "You've used all $1 free carts",
-    "placeholders": {
-      "1": {
-        "content": "$1"
-      }
-    }
+    "message": "Keep every cart in play",
+    "description": "Paywall copy."
   },
   "popup_paywall_limitSub": {
-    "message": "Upgrade to Premium to save more — your existing carts stay exactly as they are."
+    "message": "Free includes 3 carts. Premium unlocks every cart you add next — gifts, groceries, work, home projects, all separate at checkout.",
+    "description": "Paywall copy."
   },
   "popup_paywall_renewTitle": {
-    "message": "Welcome back"
+    "message": "Your carts are still here",
+    "description": "Paywall copy."
   },
   "popup_paywall_renewSub": {
-    "message": "Renew Premium to unlock your read-only carts. Everything you saved is still here, waiting."
-  },
-  "popup_paywall_feature_unlimited": {
-    "message": "Unlimited carts (vs. 3 free)"
-  },
-  "popup_paywall_feature_curated": {
-    "message": "Keep curated lists for gifts, restocks, occasions"
-  },
-  "popup_paywall_feature_cancelAnytime": {
-    "message": "Cancel anytime — all carts stay visible with 3 free"
+    "message": "Renew Premium to make your locked carts active again. Your 3 free carts and your live Amazon cart keep working either way.",
+    "description": "Paywall copy."
   },
   "popup_paywall_haveCode": {
-    "message": "Have a code?"
+    "message": "Have a promo code?",
+    "description": "Paywall copy."
   },
   "popup_paywall_promoCode": {
     "message": "Promo code"
@@ -718,13 +712,13 @@
     "message": "Annual"
   },
   "popup_paywall_annualPrice": {
-    "message": "$9.99 / yr"
+    "message": "$$9.99 / yr"
   },
   "popup_paywall_lifetime": {
     "message": "Lifetime"
   },
   "popup_paywall_lifetimePrice": {
-    "message": "$19.99 once"
+    "message": "$$19.99 once"
   },
   "popup_paywall_maybeLater": {
     "message": "Maybe later"
@@ -1125,37 +1119,28 @@
     "message": "Could not create list."
   },
   "observer_upgrade_limitTitle": {
-    "message": "Cart Limit Reached"
+    "message": "Keep every cart in play",
+    "description": "Paywall copy."
   },
   "observer_upgrade_limitSub": {
-    "message": "You've reached the free limit of 3 carts. Upgrade to Premium to create unlimited carts and unlock full editing!"
+    "message": "Free includes 3 carts. Premium unlocks every cart you add next — gifts, groceries, work, home projects, all separate at checkout.",
+    "description": "Paywall copy."
   },
   "observer_upgrade_renewTitle": {
-    "message": "Renew Premium"
+    "message": "Your carts are still here",
+    "description": "Paywall copy."
   },
   "observer_upgrade_renewSub": {
-    "message": "This cart is read-only on the free plan. Upgrade to Premium to add items to all your saved carts!"
-  },
-  "observer_upgrade_feature_unlimited": {
-    "message": "Unlimited carts"
-  },
-  "observer_upgrade_feature_fullEditing": {
-    "message": "Edit, restore, rename, merge — full functionality"
-  },
-  "observer_upgrade_feature_cancelAnytime": {
-    "message": "Cancel anytime; carts stay readable"
+    "message": "Renew Premium to make your locked carts active again. Your 3 free carts and your live Amazon cart keep working either way.",
+    "description": "Paywall copy."
   },
   "observer_upgrade_premiumCartTitle": {
-    "message": "Premium cart"
+    "message": "Keep every cart in play",
+    "description": "Paywall copy."
   },
   "observer_upgrade_premiumCartSub": {
-    "message": "This cart is locked on the free plan. Upgrade to send it to your Amazon cart and unlock all your carts."
-  },
-  "observer_upgrade_feature_allCarts": {
-    "message": "Use all your Amazon-list carts"
-  },
-  "observer_upgrade_feature_sendAny": {
-    "message": "Send any cart to your Amazon cart"
+    "message": "This cart is locked on the free plan. Premium unlocks it and every other cart, so you can send any cart back to checkout.",
+    "description": "Paywall copy."
   },
   "observer_yourStyxCarts": {
     "message": "Your Styx Carts"
@@ -2221,6 +2206,88 @@
   "popup_paywall_terms": {
     "message": "Terms of Use (EULA)",
     "description": "Link label under the paywall plan buttons."
+  },
+  "popup_paywall_limitSubLocked": {
+    "message": "Free includes 3 carts. Premium unlocks $1 and every cart you add next — gifts, groceries, work, home projects, all separate at checkout.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_limitSubCount": {
+    "message": "Free includes 3 carts. Premium unlocks your other $1 carts and every cart you add next — gifts, groceries, work, home projects, all separate at checkout.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_renewSubLocked": {
+    "message": "Renew Premium to make $1 active again. Your 3 free carts and your live Amazon cart keep working either way.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_renewSubCount": {
+    "message": "Renew Premium to make your other $1 carts active again. Your 3 free carts and your live Amazon cart keep working either way.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "popup_paywall_feature_everyList": {
+    "message": "Use every Amazon list as a Styx cart",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_feature_addRightCart": {
+    "message": "Add items to the right cart while you browse",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_feature_sendAnyCart": {
+    "message": "Send any cart back to checkout in one move",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_recommended": {
+    "message": "Recommended",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_lifetimeSub": {
+    "message": "Pay once. No subscription to remember.",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_annualSub": {
+    "message": "Renews yearly. Cancel anytime.",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_trustNote": {
+    "message": "Your carts stay in your Amazon account. Clearing and saving remain free even if Premium ends. Secure checkout via ExtensionPay/Stripe on Chrome or the App Store on Safari.",
+    "description": "Paywall copy."
+  },
+  "popup_paywall_andMore": {
+    "message": "and $1 more",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
+  },
+  "observer_upgrade_premiumCartSubLocked": {
+    "message": "Premium unlocks $1 and every other cart, so you can send any cart back to checkout.",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    },
+    "description": "Paywall copy. $1 is a locked cart name list or count."
   },
   "welcome_title": {
     "message": "Your Amazon cart, finally under control",
