@@ -16,7 +16,7 @@ xcrun safari-web-extension-converter \
 For normal web-extension source changes, do not re-run the converter. Build the bundled classic worker and sync the checked-in Safari resource copy:
 
 ```bash
-npm run sync:safari
+pnpm run sync:safari
 ```
 
 ## What's here

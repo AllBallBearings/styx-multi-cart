@@ -8,8 +8,8 @@
 # Store to strip the client-side premium bypass, matching the Chrome Web
 # Store build produced by scripts/build-zip.sh.
 #
-#   npm run sync:safari            # dev build — controls kept
-#   npm run sync:safari -- --prod  # release build — controls stripped
+#   pnpm run sync:safari            # dev build — controls kept
+#   pnpm run sync:safari -- --prod  # release build — controls stripped
 
 set -euo pipefail
 
@@ -23,7 +23,7 @@ for arg in "$@"; do
   esac
 done
 
-npm run build
+pnpm run build
 
 DEST="safari/Styx Multi-Cart/Shared (Extension)/Resources"
 
@@ -77,5 +77,5 @@ if [[ "$STRIP_DEBUG_ENT" == "1" ]]; then
   echo "synced PRODUCTION resources (developer entitlement controls stripped) to $DEST"
 else
   echo "synced DEV resources (developer entitlement controls kept) to $DEST"
-  echo "  → run 'npm run sync:safari -- --prod' before archiving for the App Store"
+  echo "  → run 'pnpm run sync:safari -- --prod' before archiving for the App Store"
 fi
