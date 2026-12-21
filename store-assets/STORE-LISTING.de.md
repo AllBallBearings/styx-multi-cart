@@ -9,7 +9,7 @@ unabhängig von der Eintragssprache. Siehe `STORE-LISTING.md` dafür.
 
 ## Name
 
-Styx Multi-Cart — Mehrere Amazon-Warenkörbe
+Styx Multi-Cart — Mehrere Amazon-Warenkörbe & Speichern
 
 ## Kurzbeschreibung (max. 132 Zeichen)
 

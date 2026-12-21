@@ -13,7 +13,8 @@ Assets uploaded to the Chrome Web Store listing form. **Not bundled into the ext
 | `icon-128.png` | Store icon | 128×128 PNG | ✅ done (copied from `icons/icon128.png`) |
 | `promo-440x280.png` | Small promo tile | 440×280 PNG (no transparency) | ✅ done — regenerate via `python3 store-assets/_render_promo.py` |
 | `promo-1400x560.png` | Marquee promo tile | 1400×560 PNG (no transparency) | ✅ done — regenerate via `python3 store-assets/_render_promo.py` |
-| `screenshots/01-popup.png` | Screenshot 1 | 1280×800 PNG | ✅ done — Amazon cart beside the side panel with 2 saved carts |
+| `screenshots/00-hero-comparison.png` | Screenshot 1 (Hero) | 1280×800 PNG | ✅ done — bright split-screen before/after comparison; regenerate via `node store-assets/_render_hero_screenshot.mjs` |
+| `screenshots/01-popup.png` | Screenshot 2 | 1280×800 PNG | ✅ done — Amazon cart beside the side panel with 2 saved carts |
 | `screenshots/02-switchCart.png` | Screenshot 2 | 1280×800 PNG | ✅ done — "Switch to this cart?" confirmation |
 | `screenshots/03-clickToAdd.png` | Screenshot 3 | 1280×800 PNG | ✅ done — add-to-cart interception callout |
 | `screenshots/04-toCart.png` | Screenshot 4 | 1280×800 PNG | ✅ done — "Add to which saved cart?" picker modal |

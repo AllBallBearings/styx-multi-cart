@@ -64,7 +64,7 @@
     }
     if (uiLanguage) document.documentElement.lang = uiLanguage;
 
-    document.title = t("manifest_name");
+    document.title = t("manifest_actionTitle");
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       el.textContent = t(el.getAttribute("data-i18n"));
     });

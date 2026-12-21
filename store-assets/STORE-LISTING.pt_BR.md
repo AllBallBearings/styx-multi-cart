@@ -9,7 +9,7 @@ idioma da ficha. Veja `STORE-LISTING.md` para isso.
 
 ## Nome
 
-Styx Multi-Cart — Vários carrinhos da Amazon
+Styx Multi-Cart — Vários carrinhos da Amazon e salvar
 
 ## Descrição curta (máx. 132 caracteres)
 

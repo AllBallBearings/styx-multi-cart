@@ -20,7 +20,7 @@ Paste these into the Chrome Web Store Developer Dashboard listing form. Keep the
 
 ## Name
 
-Styx Multi-Cart — Multiple Amazon Carts
+Styx Multi-Cart — Multiple Amazon Carts & Cart Saver
 
 ## Short description (max 132 chars)
 
