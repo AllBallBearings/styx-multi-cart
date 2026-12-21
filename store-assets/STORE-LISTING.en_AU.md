@@ -6,7 +6,7 @@ Australian English-spelling variant of `STORE-LISTING.md` for the en_AU store li
 
 ## Name
 
-Styx Multi-Cart — Multiple Amazon Carts
+Styx Multi-Cart — Multiple Amazon Carts & Cart Saver
 
 ## Short description (max 132 chars)
 

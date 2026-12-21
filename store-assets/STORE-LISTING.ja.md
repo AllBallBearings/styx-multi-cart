@@ -9,7 +9,7 @@
 
 ## 名前
 
-Styx Multi-Cart — 複数のAmazonカート
+Styx Multi-Cart — 複数のAmazonカート＆保存
 
 ## 短い説明（最大132文字）
 

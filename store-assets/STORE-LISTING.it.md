@@ -9,7 +9,7 @@ legge in inglese, indipendentemente dalla lingua della scheda. Vedi `STORE-LISTI
 
 ## Nome
 
-Styx Multi-Cart — Più carrelli Amazon
+Styx Multi-Cart — Più carrelli Amazon e salvataggio
 
 ## Descrizione breve (max 132 caratteri)
 

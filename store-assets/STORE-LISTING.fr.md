@@ -9,7 +9,7 @@ en anglais, quelle que soit la langue de la fiche. Voir `STORE-LISTING.md` pour 
 
 ## Nom
 
-Styx Multi-Cart — Plusieurs paniers Amazon
+Styx Multi-Cart — Plusieurs paniers Amazon et sauvegarde
 
 ## Description courte (132 caractères max)
 

@@ -1,7 +1,7 @@
 {
   "manifest_name": {
-    "message": "Styx Multi-Cart",
-    "description": "Extension name shown in chrome://extensions, the toolbar, and the Chrome Web Store. Brand name — keep as \"Styx Multi-Cart\" in every locale, do not translate."
+    "message": "Styx Multi-Cart — Multiple Amazon Carts & Cart Saver",
+    "description": "Extension name shown in chrome://extensions and the Chrome Web Store listing (max 75 chars). Keep the brand prefix \"Styx Multi-Cart — \" and translate the descriptive suffix."
   },
   "manifest_description": {
     "message": "Empty your Amazon cart, save it for later, and manage multiple carts with reusable Amazon Lists.",
