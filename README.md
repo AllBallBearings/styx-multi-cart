@@ -81,7 +81,7 @@ paywall UI locally. Production builds strip those controls.
 ### Chrome / Edge / Brave / … (Chrome Web Store)
 
 ```bash
-npm run build              # regenerate background.js from src/
+pnpm run build              # regenerate background.js from src/
 bash scripts/build-zip.sh  # → dist/styx-multi-cart-v<version>.zip (controls stripped)
 ```
 
@@ -91,8 +91,8 @@ that keeps the debug controls, set `STYX_KEEP_DEBUG_ENT=1`.
 ### Safari (App Store)
 
 ```bash
-npm run sync:safari            # dev build  — debug controls KEPT (for Xcode debugging)
-npm run sync:safari -- --prod  # release    — debug controls STRIPPED
+pnpm run sync:safari            # dev build  — debug controls KEPT (for Xcode debugging)
+pnpm run sync:safari -- --prod  # release    — debug controls STRIPPED
 ```
 
 Run the `--prod` sync immediately before archiving in Xcode for App Store
@@ -142,7 +142,7 @@ The logo is defined once, in `store-assets/_build_logo.py`, which writes the SVG
 python3 store-assets/_build_logo.py          # regenerate the SVG masters
 node    store-assets/_render_logo_assets.mjs # render every PNG size
 python3 store-assets/_render_promo.py --all  # refresh the promo tiles
-npm run sync:safari -- --prod                # copy into the Safari project
+pnpm run sync:safari -- --prod                # copy into the Safari project
 ```
 
 

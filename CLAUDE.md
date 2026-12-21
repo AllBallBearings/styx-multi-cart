@@ -10,27 +10,27 @@ There is no server. The extension only stores settings/entitlement in `chrome.st
 
 ## Critical build facts
 
-- **`background.js` (repo root) is GENERATED — never edit it.** It is an esbuild bundle of `src/background/index.js` plus the `lib/*.js` ESM modules. Edit `src/background/index.js`; run `npm run build` to regenerate. The manifest loads the bundled `background.js` as a classic service worker.
-- **The `safari/**/Resources/*` web-extension files are also generated copies.** The repo-root files (`content.js`, `observer.js`, `popup.*`, `status.*`, generated `background.js`) are canonical; `npm run sync:safari` copies them into the Xcode project. Don't edit the Safari `Resources/` copies by hand.
+- **`background.js` (repo root) is GENERATED — never edit it.** It is an esbuild bundle of `src/background/index.js` plus the `lib/*.js` ESM modules. Edit `src/background/index.js`; run `pnpm run build` to regenerate. The manifest loads the bundled `background.js` as a classic service worker.
+- **The `safari/**/Resources/*` web-extension files are also generated copies.** The repo-root files (`content.js`, `observer.js`, `popup.*`, `status.*`, generated `background.js`) are canonical; `pnpm run sync:safari` copies them into the Xcode project. Don't edit the Safari `Resources/` copies by hand.
 - **Two build flavors: dev vs prod.** Dev builds keep debug entitlement presets (behind a Developer-mode unlock) so the paywall UI can be exercised locally. Prod strips them via `scripts/strip-debug-ent.py`, keyed on `MC_DEBUG_ENT_START`/`_END` comment markers in `popup.js`/`popup.html`. For day-to-day dev, just load the repo folder unpacked — no build needed.
 
 ## Commands
 
 ```bash
-npm run build                  # regenerate background.js from src/background/index.js (esbuild)
-npm test                       # vitest run — unit + integration (Node env)
-npm run test:watch             # vitest watch
-npm run test:e2e               # playwright — loads the unpacked extension
-npm run test:all               # build + unit + e2e
+pnpm run build                  # regenerate background.js from src/background/index.js (esbuild)
+pnpm test                       # vitest run — unit + integration (Node env)
+pnpm run test:watch             # vitest watch
+pnpm run test:e2e               # playwright — loads the unpacked extension
+pnpm run test:all               # build + unit + e2e
 
-npx vitest run tests/unit/entitlement.test.js   # single test file
-npx vitest run -t "some name"                    # single test by name
+pnpm exec vitest run tests/unit/entitlement.test.js   # single test file
+pnpm exec vitest run -t "some name"                    # single test by name
 
 bash scripts/build-zip.sh                        # Chrome Web Store zip → dist/ (debug controls STRIPPED)
 STYX_KEEP_DEBUG_ENT=1 bash scripts/build-zip.sh  # dev-flavored zip (controls kept)
 
-npm run sync:safari            # sync web-ext files into Xcode project — debug controls KEPT
-npm run sync:safari -- --prod  # same, but debug controls STRIPPED (run right before archiving)
+pnpm run sync:safari            # sync web-ext files into Xcode project — debug controls KEPT
+pnpm run sync:safari -- --prod  # same, but debug controls STRIPPED (run right before archiving)
 ```
 
 ## Runtime architecture
